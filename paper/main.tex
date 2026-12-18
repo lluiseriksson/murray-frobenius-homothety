@@ -49,13 +49,13 @@
 \maketitle
 
 \begin{abstract}
-Let $R$ be a finite-dimensional Frobenius algebra over a field $k$ admitting a two-sided ideal $\m$ with $R/\m \cong k$, let $B$ be a nondegenerate associative bilinear form on $R$ whose Nakayama automorphism $\sigma$ satisfies $\sigma^n = \Id_R$ for some integer $n \ge 1$, and let $B'(r, s) = B(r, su)$ for a unit $u \in U(R)$. Murray (\emph{J.\ Algebra} \textbf{293} (2005), 89-101; Theorem~15) proved that if $B$ and $B'$ are homothetic over $k$, then the Nakayama norm $N_\sigma(u) = u \sigma(u) \cdots \sigma^{n-1}(u)$ lies in the center $Z(R)$, and conjectured the converse (Conjecture~16). We resolve Murray's Conjecture~16 completely and unconditionally across all finite dimensions, all Nakayama orders $n \ge 1$, all fields $k$, and all characteristics.
+Let $R$ be a finite-dimensional Frobenius algebra over a field $k$ admitting a two-sided ideal $\m$ with $R/\m \cong k$, let $B$ be a nondegenerate associative bilinear form on $R$ whose Nakayama automorphism $\sigma$ satisfies $\sigma^n = \Id_R$ for some integer $n \ge 1$, and let $B'(r, s) = B(r, su)$ for a unit $u \in U(R)$. Murray (\emph{J.\ Algebra} \textbf{293} (2005), 89-101; Theorem~15) proved that if $B$ and $B'$ are homothetic over $k$, then the Nakayama norm $N_\sigma(u) = u \sigma(u) \cdots \sigma^{n-1}(u)$ lies in the center $Z(R)$, and conjectured the converse (Conjecture~16). We determine completely and unconditionally the universal validity of Murray's Conjecture~16 across all pairs $(k, n)$ of fields $k$ and Nakayama orders $n \ge 1$ (allowing arbitrary finite dimensions) and all characteristics.
 
-First, for every finite-dimensional \emph{local} Frobenius $k$-algebra $(R, \m)$ with $R/\m \cong k$, $\sigma^n = \Id_R$, and $\Char(k) \nmid 2n$, we prove Conjecture~16 in full generality with no algebraic-closure assumption on $k$ (Theorem~\ref{thm:local-positive}). Writing $u = \alpha \tilde{u}$ with $\alpha \in k^\times$ and $\tilde{u} \in 1 + \m$, the Maschke intertwiner $W = \frac{1}{n}\sum_{j=0}^{n-1}(\sigma')^j \sigma^{-j}$ and its $B$-transpose $W^t$ both act as $\Id$ on every graded quotient $\m^i/\m^{i+1}$, rendering $T = W^t \rho_{\tilde{u}} W$ both $B$-self-adjoint and unipotent; its Catalan-binomial square root $S = \sum_{r=0}^{L-1} c_r (T - \Id)^r$ with $c_r \in \Z[1/2]$ produces an explicit unipotent operator $V = S W^{-1} \in \GL_k(R)$ satisfying $B'(r, s) = \alpha B(Vr, Vs)$. This yields an exact isometry criterion, generalizes Murray's Theorem~10 to arbitrary finite Nakayama order, and supplies the explicit closed-form unipotent homothety for all central-norm units in Murray's Example~17.
+First, for every finite-dimensional \emph{local} Frobenius $k$-algebra $(R, \m)$ with $R/\m \cong k$, $\sigma^n = \Id_R$, and $\Char(k) \nmid 2n$, we prove Conjecture~16 in full generality with no algebraic-closure assumption on $k$ (Theorem~\ref{thm:local-positive}). Writing $u = \alpha \tilde{u}$ with $\alpha \in k^\times$ and $\tilde{u} \in 1 + \m$, the Maschke intertwiner $W = \frac{1}{n}\sum_{j=0}^{n-1}(\sigma')^j \sigma^{-j}$ and its $B$-transpose $W^t$ both act as $\Id$ on every graded quotient $\m^i/\m^{i+1}$, rendering $T = W^t \rho_{\tilde{u}} W$ both $B$-self-adjoint and unipotent; its Catalan-binomial square root $S = \sum_{r=0}^{L-1} c_r (T - \Id)^r$ with $c_r \in \Z[1/2]$ produces an explicit unipotent operator $V = S W^{-1} \in \GL_k(R)$ satisfying $B'(r, s) = \alpha B(Vr, Vs)$. This reduces isometry to the similarity multiplier group $\Sim(B)$, generalizes Murray's Theorem~10 to arbitrary finite Nakayama order, and supplies the explicit closed-form unipotent homothety for all central-norm units in Murray's Example~17.
 
-Second, we prove that the characteristic condition $\Char(k) \nmid 2n$ is exact for local Frobenius algebras (Theorem~\ref{thm:char-sharp}): for every field $k$ and every $n \ge 1$ with $\Char(k) \mid 2n$, there exists a finite-dimensional local Frobenius $k$-algebra with $R/\m \cong k$, $\ord(\sigma) = n$, and $u \in 1 + \m$ with $N_\sigma(u) \in Z(R)$ for which $B$ and $B'$ fail to be homothetic over every field extension $K/k$. When $\Char(k) = 2$, $k[x]/(x^2) \otimes_k R_{\mathrm{cyc}}(n)$ ($k[x]/(x^2)$ for $n = 1$) exhibits an alternating-form obstruction on $\ker(\sigma - \Id)$; when $\Char(k) = p \ge 3$ divides $n$, $\Lambda(k^3) \otimes_k R_{\mathrm{cyc}}(n)$ (and a constant-dimension $40$-dimensional family $\Lambda(k^3) \otimes_k R(M_3)$ for $n = p$) satisfies $\rank_k(\sigma' - \Id) = \rank_k(\sigma - \Id) + 4$.
+Second, we prove that the characteristic condition $\Char(k) \nmid 2n$ is exact for local Frobenius algebras (Theorem~\ref{thm:char-sharp}): for every field $k$ and every $n \ge 1$ with $\Char(k) \mid 2n$, there exists a finite-dimensional local Frobenius $k$-algebra with $R/\m \cong k$, $\ord(\sigma) = n$, and $u \in 1 + \m$ with $N_\sigma(u) \in Z(R)$ for which $B$ and $B'$ fail to be homothetic over every field extension $K/k$. When $\Char(k) = 2$, $k[x]/(x^2)$ (for $n = 1$) and $k[x]/(x^2) \otimes_k R_{\mathrm{cyc}}(n)$ (for $n \ge 2$) exhibit an alternating-form obstruction on $\ker(\sigma - \Id)$; when $\Char(k) = p \ge 3$ divides $n$, $\Lambda(k^3) \otimes_k R_{\mathrm{cyc}}(n)$ (and a constant-dimension $40$-dimensional family $\Lambda(k^3) \otimes_k R(M_3)$ for $n = p$) satisfies $\rank_k(\sigma' - \Id) = \rank_k(\sigma - \Id) + 4$.
 
-Third, we disprove Murray's literal \emph{non-local} Conjecture~16 completely (Theorem~\ref{thm:nonlocal-disproof}). For every field $k$ and every $n \ge 2$, an explicit $(4n + 2)$-dimensional indecomposable Frobenius algebra $Q_n(k)$ with codimension-one ideal $Q_n(k)/\m \cong k$ has $\ord(\sigma) = n$ and $N_\sigma(u) = 1 \in Z(Q_n(k))$ while $B'$ is symmetric ($\sigma' = \Id$). Whenever $k$ contains a primitive $n$-th root of unity $\omega$ (in particular $k = \C$ for all $n \ge 2$, and $k = \Q, \R$ for $n = 2$), the same failure occurs in the $n^3$-dimensional indecomposable unimodular pointed Hopf algebra $H_n(\omega)$ and in a constant-dimension $6$-dimensional indecomposable quiver algebra $A_6(\omega)$. For $n = 1$ and $\Char(k) \neq 2$, the non-local conjecture holds universally over $k$ if and only if $k$ is quadratically closed ($k^\times = (k^\times)^2$), failing otherwise on $k[C_2]$ via the even-dimensional discriminant invariant. All abstract core theorems and finite-algebra certificates are independently verified in pure-Init Lean~4.36.0 (46 audited theorems, standard axioms $\subseteq \{\texttt{propext}, \texttt{Quot.sound}\}$), zero-float exact symbolic and modular arithmetic, 50-digit \texttt{mpmath} precision, and adversarial \texttt{pytest} suites.
+Third, we disprove Murray's literal \emph{non-local} Conjecture~16 completely (Theorem~\ref{thm:nonlocal-disproof}). For every field $k$ and every $n \ge 2$, an explicit $(4n + 2)$-dimensional indecomposable Frobenius algebra $Q_n(k)$ with codimension-one ideal $Q_n(k)/\m \cong k$ has $\ord(\sigma) = n$ and $N_\sigma(u) = 1 \in Z(Q_n(k))$ while $B'$ is symmetric ($\sigma' = \Id$). Whenever $k$ contains a primitive $n$-th root of unity $\omega$ (in particular $k = \C$ for all $n \ge 2$, and $k = \Q, \R$ for $n = 2$), the same failure occurs in the $n^3$-dimensional indecomposable unimodular pointed Hopf algebra $H_n(\omega)$ (a book Hopf algebra family) and in a constant-dimension $6$-dimensional indecomposable quiver algebra $A_6(\omega)$. For $n = 1$ and $\Char(k) = 2$, $A_6(1)$ supplies an indecomposable strictly non-local counterexample over every field extension; for $n = 1$ and $\Char(k) \neq 2$, the non-local conjecture holds universally over $k$ if and only if $k$ is quadratically closed ($k^\times = (k^\times)^2$), failing otherwise on $k[C_2]$ via the even-dimensional discriminant invariant. Core algebraic identities (Catalan-binomial square root, Maschke intertwining, $B$-self-adjointness, filtration closure, and Murray's transpose lemmas) and finite-algebra certificates are independently verified in pure-Init Lean~4.36.0 (46 audited theorems, standard axioms $\subseteq \{\texttt{propext}, \texttt{Quot.sound}\}$), alongside zero-float exact symbolic and modular arithmetic, 50-digit \texttt{mpmath} checks, and adversarial \texttt{pytest} suites.
 \end{abstract}
 
 \section{Introduction}
@@ -66,21 +66,21 @@ A finite-dimensional algebra $R$ over a field $k$ is called a \emph{Frobenius al
 \label{eq:nakayama-def}
 B(r, s) = B(s, \sigma(r)) \qquad \text{for all } r, s \in R.
 \end{equation}
-Thus $B$ is symmetric if and only if $\sigma = \Id_R$, and $R$ is a \emph{symmetric algebra} if it admits a symmetric nondegenerate associative bilinear form. Given a fixed associative form $B$, every other nondegenerate associative bilinear form $B'$ on $R$ has the form
+Thus $B$ is symmetric if and only if $\sigma = \Id_R$, and $R$ is a \emph{symmetric algebra} if it admits a symmetric nondegenerate associative bilinear form. Following \cite{Murray2005}, throughout this paper a \emph{form} on $R$ means a nondegenerate associative bilinear form. Given a fixed form $B$, every other nondegenerate associative bilinear form $B'$ on $R$ has the form
 \begin{equation}
 \label{eq:bprime-def}
 B'(r, s) = B(r, su) \qquad \text{for all } r, s \in R,
 \end{equation}
 for a unique unit $u \in U(R)$. Its Nakayama automorphism is $\sigma' = I_u \circ \sigma$, where $I_u(r) = u r u^{-1}$ is the inner automorphism induced by $u$. Two bilinear forms $B$ and $B'$ on $R$ are \emph{homothetic} over $k$ (written $B \sim_k B'$) if there exist $\alpha \in k^\times$ and $V \in \GL_k(R)$ such that $B'(r, s) = \alpha B(Vr, Vs)$ for all $r, s \in R$; they are \emph{isometric} (written $B \cong_k B'$) if this holds with $\alpha = 1$.
 
-In his 2005 paper \emph{Bilinear Forms on Frobenius Algebras} \cite{Murray2005}, Will Murray analyzed the homothety classes of associative bilinear forms on local Frobenius algebras and finite-dimensional Hopf algebras, building on Nakayama's theory \cite{Nakayama1939,Nakayama1941}, Watanabe's study of symmetric algebras \cite{Watanabe1992}, and his earlier work on Nakayama automorphisms \cite{Murray2003}. For local symmetric algebras $(R, \m)$ with $R/\m \cong k$ and $\Char(k) \neq 2$, Murray proved that $B \sim_k B'$ if and only if $u \in Z(R)$ (Lemma~8 of \cite{Murray2005}), and deduced that $R$ has a unique homothety class of associative bilinear forms if and only if $R$ is commutative (Theorem~10 of \cite{Murray2005}).
+In his 2005 paper \emph{Bilinear Forms on Frobenius Algebras} \cite{Murray2005}, Will Murray analyzed the homothety classes of nondegenerate associative bilinear forms on local Frobenius algebras and finite-dimensional Hopf algebras, building on Nakayama's theory \cite{Nakayama1939,Nakayama1941}, Watanabe's study of symmetric algebras \cite{Watanabe1992}, and his earlier work on Nakayama automorphisms \cite{Murray2003}. For a local symmetric algebra $(R, \m)$ with $R/\m \cong k$, $\Char(k) \neq 2$, and a \emph{symmetric} reference form $B$, Murray proved that $B \sim_k B'$ if and only if $u \in Z(R)$ (Lemma~8 of \cite{Murray2005}), and deduced that $R$ has a unique homothety class of nondegenerate associative bilinear forms if and only if $R$ is commutative (Theorem~10 of \cite{Murray2005}).
 
 To extend this characterization beyond symmetric algebras, Murray introduced the Nakayama norm
 \begin{equation}
 \label{eq:norm-def}
 N_\sigma(u) := u \sigma(u) \sigma^2(u) \cdots \sigma^{n-1}(u) \in U(R)
 \end{equation}
-whenever $\sigma^n = \Id_R$ (and showed in Theorem~14 of \cite{Murray2005} that on a local Frobenius algebra with $\Char(k) \nmid n$, finite inner order already yields a form with $\sigma^n = \Id_R$). Dropping the locality assumption to assume only an ideal $\m$ with $R/\m \cong k$ (explicitly noting that this holds for all finite group algebras and all finite-dimensional Hopf algebras), Murray proved Theorem~15 and posed Conjecture~16 of \cite{Murray2005}:
+whenever $\sigma^n = \Id_R$ (after first introducing the norm via the order of $\sigma$ in the outer automorphism group $\operatorname{Out}_k(R)$ and proving in Theorem~14 of \cite{Murray2005} that on a local Frobenius algebra with $\Char(k) \nmid n$, finite outer order already yields a form with $\sigma^n = \Id_R$). In our results below, we distinguish the three order notions explicitly: our positive local theorem (Theorem~\ref{thm:local-positive}) holds for any integer exponent $n \ge 1$ with $\sigma^n = \Id_R$ and $\Char(k) \nmid 2n$, whereas all our negative constructions exhibit exact ordinary order $\ord(\sigma) = n$ in $\operatorname{Aut}_k(R)$. Dropping the locality assumption to assume only an ideal $\m$ with $R/\m \cong k$ (explicitly noting that this holds for all finite group algebras and all finite-dimensional Hopf algebras), Murray proved Theorem~15 and posed Conjecture~16 of \cite{Murray2005}:
 
 \begin{quote}
 \textbf{Murray's Theorem~15 \cite{Murray2005}.} \emph{Suppose $R$ is Frobenius with an ideal $\m$ such that $R/\m \cong k$, and suppose $\sigma^n = \Id_R$. If $B$ and $B'$ are homothetic, then $N_\sigma(u) \in Z(R)$.}
@@ -92,15 +92,15 @@ Murray remarked immediately after Conjecture~16 that experimental evidence suppo
 
 \subsection{Main Results}
 
-In this paper we give a complete, unconditional resolution of Murray's Conjecture~16 across all finite dimensions, all orders $n \ge 1$, all fields $k$, and all characteristics. The truth of Conjecture~16 is governed by an exact dichotomy combining locality, the divisibility condition $\Char(k) \nmid 2n$, and (in the non-local symmetric case $n = 1$) quadratic closure of $k$, as summarized in Table~\ref{tab:dichotomy} and Figure~\ref{fig:dichotomy}.
+In this paper we determine completely and unconditionally the universal validity of Murray's Conjecture~16 across all pairs $(k, n)$ of fields $k$ and exact Nakayama orders $n \ge 1$ (allowing arbitrary finite dimensions) and all characteristics. Here \textbf{TRUE} means Conjecture~16 holds for every finite-dimensional algebra in the class over $k$ with $\ord(\sigma) = n$ and every unit $u \in U(R)$, whereas \textbf{FALSE} means there exists a finite-dimensional counterexample $(R, B, u)$ in that class for $(k, n)$. The truth of Conjecture~16 is governed by an exact dichotomy combining locality, the divisibility condition $\Char(k) \nmid 2n$, and (in the non-local symmetric case $n = 1$) quadratic closure of $k$, as summarized in Table~\ref{tab:dichotomy} and Figure~\ref{fig:dichotomy}.
 
 \begin{table}[ht]
 \centering
-\caption{Complete resolution of Murray's Conjecture~16 across all finite-dimensional Frobenius $k$-algebras with a two-sided ideal $\m$ satisfying $R/\m \cong k$ and exact Nakayama order $n = \ord(\sigma)$.}
+\caption{Universal validity of Murray's Conjecture~16 across all pairs $(k, n)$ of fields $k$ and exact Nakayama orders $n = \ord(\sigma)$ for finite-dimensional Frobenius $k$-algebras with a two-sided ideal $\m$ satisfying $R/\m \cong k$ (allowing arbitrary finite dimensions).}
 \label{tab:dichotomy}
 \renewcommand{\arraystretch}{1.18}
 \footnotesize
-\setlength{\tabcolsep}{4pt}
+\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}llll@{}}
 \toprule
 Algebra class & Order $n$ & Field / Char. & Verdict \& Mechanism \\
@@ -108,10 +108,11 @@ Algebra class & Order $n$ & Field / Char. & Verdict \& Mechanism \\
 Local $(R, \m)$ & Any $n \ge 1$ & $\Char(k) \nmid 2n$ (any $k$) & \textbf{TRUE} (Thm.~\ref{thm:local-positive}): explicit $V = S W^{-1}$ \\
 Local $(R, \m)$ & Any $n \ge 1$ & $\Char(k) = 2$ & \textbf{FALSE} (Thm.~\ref{thm:char-sharp}a): alt.\ obst.\ on $\ker(\sigma - \Id)$ \\
 Local $(R, \m)$ & $p \mid n$ & $\Char(k) = p \ge 3$ & \textbf{FALSE} (Thm.~\ref{thm:char-sharp}b): $\rank$ jump $+4$ \\
-Non-local ($R/\m \cong k$) & Any $n \ge 2$ & Any field $k$ & \textbf{FALSE} (Thm.~\ref{thm:nonlocal-disproof}i): $Q_n(k)$, $\sigma' = \Id$ \\
+Strictly non-local & Any $n \ge 2$ & Any field $k$ & \textbf{FALSE} (Thm.~\ref{thm:nonlocal-disproof}i): $Q_n(k)$, $\sigma' = \Id$ \\
 Non-local Hopf / $A_6$ & Any $n \ge 2$ & Prim.\ $n$-th root $\omega \in k$ & \textbf{FALSE} (Thm.~\ref{thm:nonlocal-disproof}ii,iii): $H_n(\omega)$, $A_6(\omega)$ \\
-Non-local ($R/\m \cong k$) & $n = 1$ (sym.) & $\Char(k) \neq 2$, $k^\times = (k^\times)^2$ & \textbf{TRUE} (Thm.~\ref{thm:nonlocal-disproof}iv): sym.\ diagonalization \\
-Non-local ($R/\m \cong k$) & $n = 1$ (sym.) & $\Char(k) \neq 2$, $k^\times \neq (k^\times)^2$ & \textbf{FALSE} (Thm.~\ref{thm:nonlocal-disproof}iv): $k[C_2]$, $\det$ obst. \\
+Strictly non-local & $n = 1$ (sym.) & $\Char(k) = 2$ & \textbf{FALSE} (Thm.~\ref{thm:nonlocal-disproof}iv): $A_6(1)$, alt.\ obst. \\
+Strictly non-local & $n = 1$ (sym.) & $\Char(k) \neq 2$, $k^\times = (k^\times)^2$ & \textbf{TRUE} (Thm.~\ref{thm:nonlocal-disproof}iv): sym.\ diagonalization \\
+Strictly non-local & $n = 1$ (sym.) & $\Char(k) \neq 2$, $k^\times \neq (k^\times)^2$ & \textbf{FALSE} (Thm.~\ref{thm:nonlocal-disproof}iv): $k[C_2]$, $\det$ obst. \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -119,18 +120,18 @@ Non-local ($R/\m \cong k$) & $n = 1$ (sym.) & $\Char(k) \neq 2$, $k^\times \neq 
 \begin{figure}[ht]
 \centering
 \includegraphics[width=\textwidth]{figures/fig1_dichotomy.pdf}
-\caption{Complete validity landscape of Murray's Conjecture~16. Panel (a) shows the exact local dichotomy of Theorems~\ref{thm:local-positive} and \ref{thm:char-sharp}: local Conjecture~16 holds universally for $(k, n)$ if and only if $\Char(k) \nmid 2n$. Panel (b) shows the normalized Nakayama trace gap $|\Tr(\sigma') - \Tr(\sigma)| / \dim R$ for the three non-local counterexample families of Theorem~\ref{thm:nonlocal-disproof}, all satisfying $N_\sigma(u) = 1 \in Z(R)$ and $\sigma' = \Id$.}
+\caption{Complete validity landscape of Murray's Conjecture~16. Panel (a) shows the exact local dichotomy of Theorems~\ref{thm:local-positive} and \ref{thm:char-sharp}: local Conjecture~16 holds universally for $(k, n)$ if and only if $\Char(k) \nmid 2n$. Panel (b) shows the normalized Nakayama trace gap $|\Tr(\sigma') - \Tr(\sigma)| / \dim R$ evaluated over $\C$ (characteristic $0$) for the three non-local counterexample families of Theorem~\ref{thm:nonlocal-disproof}, all satisfying $N_\sigma(u) = 1 \in Z(R)$ and $\sigma' = \Id$.}
 \label{fig:dichotomy}
 \end{figure}
 
 Our three main theorems are summarized below and proved in full in Sections~\ref{sec:positive}, \ref{sec:char-barriers}, and \ref{sec:nonlocal}.
 
 \begin{enumerate}
-\item \textbf{Positive local theorem (Theorem~\ref{thm:local-positive}):} If $(R, \m)$ is a finite-dimensional local Frobenius $k$-algebra with $R/\m \cong k$, $\sigma^n = \Id_R$, and $\Char(k) \nmid 2n$, then $B \sim_k B'$ if and only if $N_\sigma(u) \in Z(R)$. Our proof is completely constructive and avoids any algebraic-closure or bilinear canonical-form classification (such as Riehm's or Horn-Sergeichuk's classification over $\C$ \cite{Riehm1974,HornSergeichuk2006}): it works verbatim over every field $k$ with $\Char(k) \nmid 2n$, including $\Q$, $\R$, and finite fields $\F_q$ even when the nilpotency index $L$ of $\m$ exceeds $\Char(k)$. The key mechanism is that the Maschke intertwiner $W = \frac{1}{n}\sum_{j=0}^{n-1}(\sigma')^j \sigma^{-j}$ and its $B$-transpose $W^t$ both preserve the $\m$-adic filtration and act as the identity on every graded piece $\m^i/\m^{i+1}$. Consequently $T = W^t \rho_{\tilde{u}} W$ is simultaneously $B$-self-adjoint ($T^t = T$) and unipotent ($N = T - \Id_R$ satisfies $N^L = 0$), allowing a square root $S = \sum_{r=0}^{L-1} c_r N^r$ whose coefficients $c_r = (-1)^{r-1} C_{r-1}/2^{2r-1}$ lie in $\Z[1/2]$ (where $C_m$ is the $m$-th Catalan number). Setting $V = S W^{-1}$ yields a unipotent operator with $B'(r, s) = \alpha B(Vr, Vs)$ (Figure~\ref{fig:pipeline}).
+\item \textbf{Positive local theorem (Theorem~\ref{thm:local-positive}):} If $(R, \m)$ is a finite-dimensional local Frobenius $k$-algebra with $R/\m \cong k$, $\sigma^n = \Id_R$, and $\Char(k) \nmid 2n$, then $B \sim_k B'$ if and only if $N_\sigma(u) \in Z(R)$. While the broad strategy of matching asymmetries and extracting a polynomial square root has classical precedents in bilinear-form theory (notably Riehm's equivalence theory over general fields \cite{Riehm1974} and Horn and Sergeichuk's Lemma~4 over $\C$ \cite{HornSergeichuk2006}), our proof is completely constructive and avoids canonical-form classification: it works verbatim over every field $k$ with $\Char(k) \nmid 2n$, including $\Q$, $\R$, and finite fields $\F_q$ even when the nilpotency index $L$ of $\m$ exceeds $\Char(k)$. The key mechanism is that the Maschke intertwiner $W = \frac{1}{n}\sum_{j=0}^{n-1}(\sigma')^j \sigma^{-j}$ and its $B$-transpose $W^t$ both preserve the $\m$-adic filtration and act as the identity on every graded piece $\m^i/\m^{i+1}$. Consequently $T = W^t \rho_{\tilde{u}} W$ is simultaneously $B$-self-adjoint ($T^t = T$) and unipotent ($N = T - \Id_R$ satisfies $N^L = 0$), allowing a square root $S = \sum_{r=0}^{L-1} c_r N^r$ whose coefficients $c_0 = 1$ and $c_r = (-1)^{r-1} C_{r-1}/2^{2r-1}$ ($r \ge 1$, where $C_m$ is the $m$-th Catalan number) lie in $\Z[1/2]$. Setting $V = S W^{-1}$ yields a unipotent operator with $B'(r, s) = \alpha B(Vr, Vs)$ (Figure~\ref{fig:pipeline}), which also reduces isometry to the similarity multiplier group $\Sim(B)$ (Corollary~\ref{cor:isometry}).
 
 \item \textbf{Exact local characteristic dichotomy (Theorem~\ref{thm:char-sharp} and Corollary~\ref{cor:local-dichotomy}):} Both divisibility conditions in $\Char(k) \nmid 2n$ are necessary. Whenever $\Char(k) = 2$ (for any $n \ge 1$) or $\Char(k) = p \ge 3$ divides $n$, there exists a finite-dimensional local Frobenius $k$-algebra with $R/\m \cong k$, $\ord(\sigma) = n$, and a unit $u \in 1 + \m$ with $N_\sigma(u) \in Z(R)$ whose forms $B$ and $B'$ are not homothetic over $k$ or over any field extension $K/k$. In characteristic $2$ the obstruction is that $B|_{\ker(\sigma - \Id)}$ is alternating while $B'|_{\ker(\sigma - \Id)}$ is non-alternating. In odd characteristic $p \mid n$ the obstruction is a rank jump $\rank_k(\sigma' - \Id) = \rank_k(\sigma - \Id) + 4$, established uniformly for all $n$ divisible by $p$ via a direct block-matrix kernel calculation and achieved in constant dimension $40$ for all prime orders $n = p \ge 3$.
 
-\item \textbf{Complete non-local disproof (Theorem~\ref{thm:nonlocal-disproof}):} Without locality, Conjecture~16 fails in every order $n \ge 2$ over every field $k$ (via the $(4n+2)$-dimensional indecomposable algebra $Q_n(k)$), and in particular fails over $\C$ (and over $\Q$ and $\R$ for $n = 2$) for the $n^3$-dimensional indecomposable unimodular pointed Hopf algebras $H_n(\omega)$ and the constant-dimension $6$-dimensional indecomposable Nakayama quiver algebras $A_6(\omega)$. In all three families, $N_\sigma(u) = 1 \in Z(R)$ while $B$ is non-symmetric of exact order $n$ and $B'$ is symmetric ($\sigma' = \Id$). Finally, for $n = 1$ and $\Char(k) \neq 2$, the non-local conjecture holds universally over $k$ if and only if $k$ is quadratically closed.
+\item \textbf{Complete non-local disproof (Theorem~\ref{thm:nonlocal-disproof}):} Without locality, Conjecture~16 fails in every order $n \ge 2$ over every field $k$ (via the $(4n+2)$-dimensional indecomposable algebra $Q_n(k)$), and in particular fails over $\C$ (and over $\Q$ and $\R$ for $n = 2$) for the $n^3$-dimensional indecomposable unimodular pointed Hopf algebras $H_n(\omega)$ (a family of book Hopf algebras in the quantum-linear-space theory of Andruskiewitsch and Schneider \cite{AndruskiewitschSchneider1998} and Helbig \cite{Helbig2012}) and the constant-dimension $6$-dimensional indecomposable Nakayama quiver algebras $A_6(\omega)$. In all three families, $N_\sigma(u) = 1 \in Z(R)$ while $B$ is non-symmetric of exact order $n$ and $B'$ is symmetric ($\sigma' = \Id$). Finally, for $n = 1$, strictly non-local Conjecture~16 fails over every field of characteristic $2$ (via $A_6(1)$), and for $\Char(k) \neq 2$ holds universally over $k$ if and only if $k$ is quadratically closed.
 \end{enumerate}
 
 \section{Preliminaries and Transpose Identities}
@@ -235,7 +236,7 @@ We now prove our first main theorem, whose constructive pipeline is illustrated 
 \begin{figure}[ht]
 \centering
 \includegraphics[width=\textwidth]{figures/fig2_pipeline.pdf}
-\caption{The three-step constructive unipotent homothety pipeline of Theorem~\ref{thm:local-positive}, highlighting exactly where locality, $\Char(k) \nmid n$, and $\Char(k) \neq 2$ enter the proof.}
+\caption{The three-stage constructive unipotent homothety pipeline of Theorem~\ref{thm:local-positive} (combining Steps~1-4 of the proof), highlighting where locality (providing both the nilpotent radical filtration and the decomposition $R = k \cdot 1 \oplus \m$), $\Char(k) \nmid n$, and $\Char(k) \neq 2$ enter.}
 \label{fig:pipeline}
 \end{figure}
 
@@ -336,7 +337,7 @@ By Theorem~\ref{thm:local-positive}, $N_\sigma(u) \in Z(R)$ implies $B' \cong_k 
 
 \begin{corollary}[Generalization of Murray's Theorem~10]
 \label{cor:unique-homothety}
-Let $(R, \m)$ be a finite-dimensional local Frobenius $k$-algebra with $R/\m \cong k$, form $B$ satisfying $\sigma^n = \Id_R$, and $\Char(k) \nmid 2n$. Then $R$ admits a unique homothety class of associative bilinear forms over $k$ if and only if $N_\sigma(u) \in Z(R)$ for every $u \in U(R)$ (equivalently, $(\sigma')^n = \Id_R$ for every associative form $B'$ on $R$).
+Let $(R, \m)$ be a finite-dimensional local Frobenius $k$-algebra with $R/\m \cong k$, nondegenerate associative form $B$ satisfying $\sigma^n = \Id_R$, and $\Char(k) \nmid 2n$. Then $R$ admits a unique homothety class of nondegenerate associative bilinear forms over $k$ if and only if $N_\sigma(u) \in Z(R)$ for every $u \in U(R)$ (equivalently, $(\sigma')^n = \Id_R$ for every nondegenerate associative form $B'$ on $R$).
 \end{corollary}
 
 \begin{proof}
@@ -364,9 +365,9 @@ which satisfies $\alpha V(\epsilon, c, d, f)^T B V(\epsilon, c, d, f) = B'$ iden
 \begin{proof}
 For $\tilde{u} = 1 + ax + by + cxy + dyx + fxyx$, direct multiplication gives
 \[
-N_\sigma(\tilde{u}) = \tilde{u}\sigma(\tilde{u}) = 1 + (a + b)(x + y) + (c + d + a^2) xy + (c + d + b^2) yx + 2f xyx.
+N_\sigma(\tilde{u}) = \tilde{u}\sigma(\tilde{u}) = 1 + (a + b)(x + y) + (c + d + a^2) xy + (c + d + b^2) yx + \bigl(2f + (a + b)(c + d)\bigr) xyx.
 \]
-The center of $R$ is $Z(R) = \operatorname{span}_k\{1, xy + yx, xyx\}$, since $[x, y] = xy - yx \neq 0$, $[x, xy] = -xyx$, and $[x, yx] = xyx$. Hence $N_\sigma(\tilde{u}) \in Z(R)$ if and only if $a + b = 0$ and $a^2 = b^2$, i.e., $b = -a = -\epsilon$ (with $c, d, f \in k$ completely arbitrary). Direct evaluation of $W = \frac{1}{2}(\Id + \sigma' \sigma^{-1})$, $T = W^t \rho_{\tilde{u}} W$, and $S = \Id + \frac{1}{2} N - \frac{1}{8} N^2 + \frac{1}{16} N^3$ yields \eqref{eq:ex17-V}; scaling by $4$ gives an exact polynomial identity $(4V)^T B (4V) = 16 B'/\alpha$ in $\Z[\epsilon, c, d, f]$, machine-verified universally in Lean~4 (\texttt{ex17\_universal\_homothety}).
+The center of $R$ is $Z(R) = \operatorname{span}_k\{1, xy + yx, xyx\}$, since $[x, y] = xy - yx \neq 0$, $[x, xy] = -xyx$, and $[x, yx] = xyx$. Hence $N_\sigma(\tilde{u}) \in Z(R)$ if and only if $a + b = 0$ and $a^2 = b^2$, i.e., $b = -a = -\epsilon$ (with $c, d, f \in k$ completely arbitrary; notice that $(a+b)(c+d)xyx$ is central and vanishes when $b = -a$). Direct evaluation of $W = \frac{1}{2}(\Id + \sigma' \sigma^{-1})$, $T = W^t \rho_{\tilde{u}} W$, and $S = \Id + \frac{1}{2} N - \frac{1}{8} N^2 + \frac{1}{16} N^3$ yields \eqref{eq:ex17-V}; scaling by $4$ gives a polynomial identity $(4V)^T B (4V) = 16 B'/\alpha$ over $\Z[\epsilon, c, d, f]$, verified in Lean~4 for all $(\epsilon, c, d, f) \in \Z^4$ (\texttt{ex17\_universal\_homothety}; since $\Z$ is an infinite integral domain, vanishing on $\Z^4$ implies equality in $\Z[\epsilon, c, d, f]$ and hence specialization to every field $k$ with $\Char(k) \neq 2$).
 \end{proof}
 
 \section{Exact Sharpness of the Characteristic Condition \texorpdfstring{$\Char(k) \nmid 2n$}{char(k) not dividing 2n}}
@@ -493,7 +494,7 @@ Fix a field $k$ and an integer $n \ge 1$. The local version of Murray's Conjectu
 \section{Complete Disproof of Murray's Literal Non-Local Conjecture}
 \label{sec:nonlocal}
 
-In Theorem~15 and Conjecture~16 of \cite{Murray2005}, Murray explicitly relaxed locality to the existence of a two-sided ideal $\m$ with $R/\m \cong k$, highlighting finite group algebras and finite-dimensional Hopf algebras as motivating examples. We now show that Conjecture~16 fails completely in the non-local setting: for every order $n \ge 2$ it fails over every field $k$ (including $\C$) and in particular for indecomposable unimodular finite-dimensional Hopf algebras, while for $n = 1$ ($\Char(k) \neq 2$) it holds universally over $k$ if and only if $k$ is quadratically closed.
+In Theorem~15 and Conjecture~16 of \cite{Murray2005}, Murray explicitly relaxed locality to the existence of a two-sided ideal $\m$ with $R/\m \cong k$, highlighting finite group algebras and finite-dimensional Hopf algebras as motivating examples. We now show that Conjecture~16 fails completely in the non-local setting: for every order $n \ge 2$ it fails over every field $k$ (including $\C$) and in particular for indecomposable unimodular pointed finite-dimensional Hopf algebras, while for $n = 1$ strictly non-local Conjecture~16 fails over every field of characteristic $2$ and (for $\Char(k) \neq 2$) holds universally over $k$ if and only if $k$ is quadratically closed.
 
 \begin{theorem}[Complete Disproof of Non-Local Murray Conjecture~16]
 \label{thm:nonlocal-disproof}
@@ -510,9 +511,9 @@ g^a g^b &= g^{a+b}, & g^a (g^b s_2) &= (g^a s_2) g^b = g^{a+b} s_2, \\
 x_i g^a &= x_{i+a}, & g^a y_i &= y_{i-a}, \\
 x_i y_j &= \delta_{i, j} s_1, & y_j x_i &= g^{i-j} s_2,
 \end{align*}
-with all other basis products equal to zero (indices modulo $n$). Then $Q_n(k)$ is an associative, indecomposable Frobenius $k$-algebra with two-sided ideal $\m = \operatorname{span}_k\{s_1, g^a, g^a s_2, x_i, y_i\}$ satisfying $Q_n(k)/\m \cong k$. For the associative form $B(r, s) = \lambda(rs)$ with $\lambda(s_1) = \lambda(g^1 s_2) = 1$ (and $0$ on all other basis elements), $B$ is nondegenerate and non-symmetric with $\ord(\sigma) = n$ and $\Tr(\sigma) = 2n + 2$. Taking $u := e_1 + g^1 \in U(Q_n(k))$ gives $N_\sigma(u) = 1 \in Z(Q_n(k))$, yet $B'(r, s) = B(r, su)$ is symmetric ($\sigma' = \Id$, $\Tr(\sigma') = 4n + 2$). Hence $B$ and $B'$ are not homothetic over any field extension $K/k$.
+with all other basis products equal to zero (indices modulo $n$). Then $Q_n(k)$ is an associative, indecomposable Frobenius $k$-algebra with two-sided ideal $\m = \operatorname{span}_k\{s_1, g^a, g^a s_2, x_i, y_i\}$ satisfying $Q_n(k)/\m \cong k$. For the associative form $B(r, s) = \lambda(rs)$ with $\lambda(s_1) = \lambda(g^1 s_2) = 1$ (and $0$ on all other basis elements), $B$ is nondegenerate and non-symmetric with $\ord(\sigma) = n$ and $\Tr(\sigma) = (2n + 2)\cdot 1_k$. Taking $u := e_1 + g^1 \in U(Q_n(k))$ gives $N_\sigma(u) = 1 \in Z(Q_n(k))$, yet $B'(r, s) = B(r, su)$ is symmetric ($\sigma' = \Id$, $\Tr(\sigma') = (4n + 2)\cdot 1_k$). Hence $B$ and $B'$ are not homothetic over any field extension $K/k$.
 
-\item[(ii)] \textbf{Finite-dimensional indecomposable unimodular Hopf algebras (all $n \ge 2$, whenever $k$ contains a primitive $n$-th root of unity $\omega$):} Let $H_n(\omega)$ be the $n^3$-dimensional bosonized quantum linear space algebra
+\item[(ii)] \textbf{Finite-dimensional indecomposable unimodular pointed Hopf algebras (all $n \ge 2$, whenever $k$ contains a primitive $n$-th root of unity $\omega$):} Let $H_n(\omega)$ be the $n^3$-dimensional book Hopf algebra (a bosonized quantum linear space in the sense of \cite{AndruskiewitschSchneider1998,Helbig2012})
 \begin{equation}
 \label{eq:Hn-def}
 H_n(\omega) := k\langle g, x, y \rangle / \bigl(g^n = 1,\ x^n = y^n = 0,\ gx = \omega xg,\ gy = \omega^{-1} yg,\ xy = \omega^{-1} yx\bigr),
@@ -522,31 +523,36 @@ equipped with the Hopf algebra structure
 \Delta(g) &= g \otimes g, & \Delta(x) &= x \otimes 1 + g \otimes x, & \Delta(y) &= y \otimes 1 + g \otimes y, \\
 \varepsilon(g) &= 1, & \varepsilon(x) &= \varepsilon(y) = 0, & S(g) &= g^{-1},\ S(x) = -g^{-1}x,\ S(y) = -g^{-1}y.
 \end{align*}
-Then $H_n(\omega)$ is an indecomposable finite-dimensional unimodular Hopf algebra whose counit ideal $\m = \ker(\varepsilon)$ satisfies $H_n(\omega)/\m \cong k$. For the integral form $B(r, s) = \lambda(rs)$ where $\lambda$ extracts the coefficient of $x^{n-1} y^{n-1}$ in the PBW basis $\{g^a x^b y^c : 0 \le a, b, c \le n - 1\}$, $B$ is nondegenerate and non-symmetric with $\sigma(g^a x^b y^c) = \omega^{b-c} g^a x^b y^c$, $\ord(\sigma) = n$, and $\Tr(\sigma) = 0$. The group-like unit $u := g^{-1} \in U(H_n(\omega))$ satisfies $N_\sigma(u) = 1 \in Z(H_n(\omega))$, yet $B'(r, s) = B(r, sg^{-1})$ is symmetric ($\sigma' = \Id$, $\Tr(\sigma') = n^3$). In particular, $B$ and $B'$ are not homothetic over any field extension $K/k$. (For $n = 2$ and $\omega = -1$, $H_2(-1) \cong \Lambda(k^2) \# k[C_2]$ is $8$-dimensional and valid over every field $k$ with $\Char(k) \neq 2$, including $\Q$, $\R$, and $\C$.)
+Then $H_n(\omega)$ is an indecomposable finite-dimensional unimodular pointed Hopf algebra whose counit ideal $\m = \ker(\varepsilon)$ satisfies $H_n(\omega)/\m \cong k$. For the form $B(r, s) = \lambda(rs)$ induced by the right integral $\lambda \in H_n(\omega)^*$ extracting the coefficient of $x^{n-1} y^{n-1}$ in the PBW basis $\{g^a x^b y^c : 0 \le a, b, c \le n - 1\}$, $B$ is nondegenerate and non-symmetric with $\sigma(g^a x^b y^c) = \omega^{b-c} g^a x^b y^c$, $\ord(\sigma) = n$, and $\Tr(\sigma) = 0$. The group-like unit $u := g^{-1} \in U(H_n(\omega))$ satisfies $N_\sigma(u) = 1 \in Z(H_n(\omega))$, yet $B'(r, s) = B(r, sg^{-1})$ is symmetric ($\sigma' = \Id$, $\Tr(\sigma') = n^3 \cdot 1_k \neq 0$). In particular, $B$ and $B'$ are not homothetic over any field extension $K/k$. (For $n = 2$ and $\omega = -1$, $H_2(-1) \cong \Lambda(k^2) \# k[C_2]$ is $8$-dimensional and valid over every field $k$ with $\Char(k) \neq 2$, including $\Q$, $\R$, and $\C$.)
 
-\item[(iii)] \textbf{Minimal constant-dimension $6$-dimensional indecomposable Frobenius algebra $A_6(\omega)$ (all $n \ge 2$, whenever $k$ contains a primitive $n$-th root of unity $\omega$):} Let $A_6(\omega)$ be the $6$-dimensional self-injective Nakayama algebra of Kupisch series $(3, 3)$ with basis $\{e_1, e_2, x, y, xy, yx\}$, orthogonal idempotents $e_1 + e_2 = 1$, $e_1 x e_2 = x$, $e_2 y e_1 = y$, and $xyx = yxy = 0$. Its two-sided ideal $\m = \operatorname{span}_k\{e_2, x, y, xy, yx\}$ satisfies $A_6(\omega)/\m \cong k$. For $B(r, s) = \lambda(rs)$ with $\lambda(xy) = 1$, $\lambda(yx) = \omega^{-1}$ (other basis values $0$), we have $\sigma = \diag(1, 1, \omega, \omega^{-1}, 1, 1)$ of exact order $n$. The unit $u := e_1 + \omega e_2$ satisfies $N_\sigma(u) = 1 \in Z(A_6(\omega))$, yet $B'$ is symmetric ($\sigma' = \Id$), so $B$ and $B'$ are not homothetic over any extension $K/k$.
+\item[(iii)] \textbf{Constant-dimension $6$-dimensional indecomposable algebra $A_6(\omega)$ (all $n \ge 2$, whenever $k$ contains a primitive $n$-th root of unity $\omega$):} Let $A_6(\omega)$ be the $6$-dimensional self-injective Nakayama algebra of Kupisch series $(3, 3)$ with basis $\{e_1, e_2, x, y, xy, yx\}$, orthogonal idempotents $e_1 + e_2 = 1$, $e_1 x e_2 = x$, $e_2 y e_1 = y$, and $xyx = yxy = 0$. Its two-sided ideal $\m = \operatorname{span}_k\{e_2, x, y, xy, yx\}$ satisfies $A_6(\omega)/\m \cong k$. For $B(r, s) = \lambda(rs)$ with $\lambda(xy) = 1$, $\lambda(yx) = \omega^{-1}$ (other basis values $0$), we have $\sigma = \diag(1, 1, \omega, \omega^{-1}, 1, 1)$ of exact order $n$. The unit $u := e_1 + \omega e_2$ satisfies $N_\sigma(u) = 1 \in Z(A_6(\omega))$, yet $B'$ is symmetric ($\sigma' = \Id$), so $B$ and $B'$ are not homothetic over any extension $K/k$.
 
-\item[(iv)] \textbf{Complete non-local symmetric dichotomy ($n = 1$, $\Char(k) \neq 2$):} For a field $k$ with $\Char(k) \neq 2$, Murray's Conjecture~16 for $n = 1$ holds for all finite-dimensional symmetric Frobenius $k$-algebras with a two-sided ideal $\m$ satisfying $R/\m \cong k$ if and only if $k$ is quadratically closed ($k^\times = (k^\times)^2$).
+\item[(iv)] \textbf{Complete non-local symmetric dichotomy ($n = 1$):} When $\Char(k) = 2$, Conjecture~16 fails among indecomposable strictly non-local symmetric Frobenius $k$-algebras over every field $k$ (and every extension $K/k$) via $A_6(1)$ with $\lambda(xy) = \lambda(yx) = 1$ and $u = 1 + xy \in Z(A_6(1))^\times$. When $\Char(k) \neq 2$, Murray's Conjecture~16 for $n = 1$ holds for all finite-dimensional symmetric Frobenius $k$-algebras with a two-sided ideal $\m$ satisfying $R/\m \cong k$ if and only if $k$ is quadratically closed ($k^\times = (k^\times)^2$).
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 \textbf{Proof of (i).}
-Associativity on all basis triples follows directly from the Peirce compatibility $e_1 Q_n e_1 = \operatorname{span}\{e_1, s_1\}$, $e_2 Q_n e_2 = \operatorname{span}\{g^a, g^a s_2\}$, $e_1 Q_n e_2 = \operatorname{span}\{x_i\}$, $e_2 Q_n e_1 = \operatorname{span}\{y_i\}$:
+Decompose $Q_n(k) = D \oplus J$, where $D := k e_1 \oplus \operatorname{span}_k\{g^a : a \in \Z/n\Z\} \cong k \times k[C_n]$ is an associative subalgebra and $J := X \oplus Y \oplus S$ with $X = \operatorname{span}_k\{x_i\}$, $Y = \operatorname{span}_k\{y_i\}$, and $S = \operatorname{span}_k\{s_1, g^a s_2\}$. Direct inspection of the multiplication table shows that $X$, $Y$, and $S$ are $D$-bimodules with Peirce corners $X = e_1 X e_2$, $Y = e_2 Y e_1$, and $S = e_1 S e_1 \oplus e_2 S e_2$ (for example, $x_i(g^a g^b) = x_{i+a+b} = (x_i g^a) g^b$ and $(g^a g^b) y_j = y_{j-a-b} = g^a(g^b y_j)$), while $J^2 \subseteq S$ and $SJ = JS = 0$. Consequently, associativity holds on all basis triples:
 \begin{itemize}
-\item $(x_i g^a) y_j = x_{i+a} y_j = \delta_{i+a, j} s_1 = \delta_{i, j-a} s_1 = x_i y_{j-a} = x_i (g^a y_j)$;
-\item $(g^a y_j) x_i = y_{j-a} x_i = g^{i - j + a} s_2 = g^a (g^{i-j} s_2) = g^a (y_j x_i)$;
-\item $y_j (x_i g^a) = y_j x_{i+a} = g^{i+a-j} s_2 = (g^{i-j} s_2) g^a = (y_j x_i) g^a$;
-\item all triple products involving at least two elements of $\{x_i, y_j, s_1, g^a s_2\}$ vanish on both sides (since $s_1$ and $g^a s_2$ annihilate $x_i, y_j, s_1, g^b s_2$).
+\item every triple in $D^3$ is associative because $D \cong k \times k[C_n]$ is associative;
+\item every triple with two factors in $D$ and one in $J$ is associative by the $D$-bimodule axioms on $X, Y, S$;
+\item every triple in $J^3$ vanishes on both sides because $J^2 \subseteq S$ and $SJ = JS = 0$;
+\item for triples with one factor in $D$ and two in $J$, if either $J$-factor lies in $S$ then both sides vanish because $SJ = JS = 0$ and $D$ preserves $J$ and $S$; if both $J$-factors lie in $X \cup Y$, any incompatible Peirce idempotent vanishes on both sides, the unit actions of $e_1, e_2$ agree by the corner decomposition, and the three cyclic-index compatibilities hold directly:
+\begin{align*}
+(x_i g^a) y_j &= x_{i+a} y_j = \delta_{i+a, j} s_1 = \delta_{i, j-a} s_1 = x_i y_{j-a} = x_i (g^a y_j), \\
+(g^a y_j) x_i &= y_{j-a} x_i = g^{i - j + a} s_2 = g^a (g^{i-j} s_2) = g^a (y_j x_i), \\
+y_j (x_i g^a) &= y_j x_{i+a} = g^{i+a-j} s_2 = (g^{i-j} s_2) g^a = (y_j x_i) g^a.
+\end{align*}
 \end{itemize}
-Because no product of two basis elements can produce $e_1$ unless both factors are $e_1$, $\m$ is a two-sided ideal of codimension $1$ with $Q_n(k)/\m \cong k e_1 \cong k$. Moreover, $Q_n(k)$ is indecomposable: if $c \in Z(Q_n(k))$ is a central idempotent, then its $e_1$-component is $\mu_1 e_1$ ($\mu_1 \in \{0, 1\}$) and its $e_2$-component lies in $k[g] \oplus k[g]s_2$; centrality against $x_0$ yields $\mu_1 x_0 = c x_0 = x_0 c$, which forces the $k[g]$-part of $c$ to be $\mu_1 e_2$ (since $x_0 g^a = x_a$ are linearly independent), hence $c - \mu_1 \cdot 1$ is nilpotent and idempotent, so $c \in \{0, 1\}$.
+Because no product of two basis elements can produce $e_1$ unless both factors are $e_1$, $\m$ is a two-sided ideal of codimension $1$ with $Q_n(k)/\m \cong k e_1 \cong k$. Moreover, $Q_n(k)$ is indecomposable: let $c \in Z(Q_n(k))$ be a central idempotent. Since $c$ commutes with $e_1$ and $e_2$, its $X$- and $Y$-components vanish, so $c = \mu e_1 + \nu s_1 + h(g) + q(g) s_2$ with $\mu, \nu \in k$ and $h(g), q(g) \in k[C_n]$. Equating $e_1 Q_n e_1$-components in $c^2 = c$ gives $\mu^2 = \mu$ (so $\mu \in \{0, 1\}$, hence $2\mu - 1 = \pm 1 \neq 0$ in every characteristic) and $(2\mu - 1)\nu = 0$, forcing $\nu = 0$. Centrality against $x_0$ gives $\mu x_0 = c x_0 = x_0 c = x_0 h(g)$; since $\{x_0 g^a = x_a\}_{a \in \Z/n\Z}$ is linearly independent, $h(g) = \mu e_2$. Writing $z := q(g) s_2$, we have $c = \mu \cdot 1 + z$ with $z^2 = 0$, so $c^2 = c$ yields $(2\mu - 1)z = 0$ and therefore $z = 0$, i.e., $c = \mu \cdot 1 \in \{0, 1\}$.
 
 In the given basis, the bilinear form $B$ pairs $e_1$ with $s_1$, $g^a$ with $g^{1-a} s_2$, $x_i$ with $y_i$, and $y_j$ with $x_{j+1}$ (each with entry $1$, all other entries $0$). Thus $B$ is a permutation matrix ($\det B = \pm 1$), hence nondegenerate. Checking \eqref{eq:nakayama-def} on every basis pair gives $\sigma(e_1) = e_1$, $\sigma(s_1) = s_1$, $\sigma(g^a) = g^a$, $\sigma(g^a s_2) = g^a s_2$, and
 \begin{align*}
 B(x_i, y_i) &= 1 = B(y_i, x_{i+1}) \implies \sigma(x_i) = x_{i+1}, \\
 B(y_j, x_{j+1}) &= 1 = B(x_{j+1}, y_{j+1}) \implies \sigma(y_j) = y_{j+1}.
 \end{align*}
-Thus $\ord(\sigma) = n$ and $\Tr(\sigma) = 2n + 2$ (as $\sigma$ fixes the $2n + 2$ basis vectors in $e_1 Q_n e_1 \oplus e_2 Q_n e_2$ and permutes $\{x_i\}$ and $\{y_j\}$ without fixed points since $n \ge 2$). In particular, $B$ is non-symmetric ($B(x_0, y_0) = 1 \neq 0 = B(y_0, x_0)$).
+Thus $\ord(\sigma) = n$ and $\Tr(\sigma) = (2n + 2) \cdot 1_k$ (as $\sigma$ fixes the $2n + 2$ basis vectors in $e_1 Q_n e_1 \oplus e_2 Q_n e_2$ and permutes $\{x_i\}$ and $\{y_j\}$ without fixed points since $n \ge 2$). In particular, $B$ is non-symmetric ($B(x_0, y_0) = 1 \neq 0 = B(y_0, x_0)$).
 
 Now take $u = e_1 + g^1 \in U(Q_n(k))$ (with $u^{-1} = e_1 + g^{-1}$). Since $\sigma(u) = u$, we have
 \[
@@ -557,11 +563,11 @@ Computing $\sigma'(r) = u \sigma(r) u^{-1}$ on the basis gives $\sigma' = \Id$ o
 \sigma'(x_i) &= (e_1 + g^1) x_{i+1} (e_1 + g^{-1}) = x_{i+1} g^{-1} = x_i, \\
 \sigma'(y_j) &= (e_1 + g^1) y_{j+1} (e_1 + g^{-1}) = g^1 y_{j+1} = y_j.
 \end{align*}
-Hence $\sigma' = \Id_{Q_n(k)}$, so $B'$ is symmetric while $B$ is non-symmetric. By Lemma~\ref{lem:homothety-invariants}(i), $B$ and $B'$ are never homothetic over any extension $K/k$.
+Hence $\sigma' = \Id_{Q_n(k)}$, so $B'$ is symmetric while $B$ is non-symmetric (a characteristic-independent obstruction: $\sigma \neq \Id$ cannot be similar to $\sigma' = \Id$). By Lemma~\ref{lem:homothety-invariants}(i), $B$ and $B'$ are never homothetic over any extension $K/k$.
 
 \medskip
 \noindent\textbf{Proof of (ii).}
-We verify that $H_n(\omega)$ is a well-defined $n^3$-dimensional Hopf algebra. Define an associative multiplication on the $n^3$-dimensional $k$-vector space with basis $\{g^a x^b y^c : 0 \le a, b, c \le n - 1\}$ by
+We verify that $H_n(\omega)$ is a well-defined $n^3$-dimensional unimodular pointed Hopf algebra. Because $k$ contains a primitive $n$-th root of unity $\omega$, the derivative of $T^n - 1$ at $\omega$ is $n \omega^{n-1} \neq 0$, so $\Char(k) \nmid n$. Define an associative multiplication on the $n^3$-dimensional $k$-vector space with basis $\{g^a x^b y^c : 0 \le a, b, c \le n - 1\}$ by
 \begin{equation}
 \label{eq:Hn-mult}
 (g^{a_1} x^{b_1} y^{c_1})(g^{a_2} x^{b_2} y^{c_2}) =
@@ -579,7 +585,13 @@ To check that $\Delta$ is an algebra homomorphism: $\Delta(g)^n = g^n \otimes g^
 &= \omega^{-1}\bigl(yx \otimes 1 + gx \otimes y + yg \otimes x + g^2 \otimes yx\bigr)
 = \omega^{-1}\Delta(y)\Delta(x).
 \end{align*}
-Furthermore, $A := x \otimes 1$ and $B_{\mathrm{op}} := g \otimes x$ satisfy $B_{\mathrm{op}} A = \omega A B_{\mathrm{op}}$; because $\omega$ is a primitive $n$-th root of unity, the $q$-binomial coefficients $\binom{n}{r}_\omega$ vanish for $1 \le r \le n - 1$, giving $\Delta(x)^n = A^n + B_{\mathrm{op}}^n = x^n \otimes 1 + g^n \otimes x^n = 0$. The same argument with $\omega^{-1}$ gives $\Delta(y)^n = 0$. Coassociativity and counit axioms hold immediately on the skew-primitive generators $x, y$ and group-like generator $g$. For the antipode $S$, $S(x) \cdot 1 + S(g) x = -g^{-1}x + g^{-1}x = 0 = x S(1) + g S(x)$ (and identically for $y, g$), and $S$ reverses all defining relations: $S(x) S(g) = (-g^{-1}x)g^{-1} = -\omega g^{-2} x = \omega S(g) S(x)$, $S(y) S(g) = \omega^{-1} S(g) S(y)$, and $S(y) S(x) = \omega^{-1} g^{-2} yx = \omega^{-1} S(x) S(y)$. Because $\varepsilon \colon H_n(\omega) \to k$ is a surjective algebra homomorphism, $\m = \ker(\varepsilon)$ is a two-sided ideal with $H_n(\omega)/\m \cong k$. Indecomposability holds because the primitive idempotents $e_j = \frac{1}{n} \sum_{r=0}^{n-1} \omega^{-jr} g^r$ ($j \in \Z/n\Z$) satisfy $x e_j = e_{j-1} x$, linking all $n$ vertices in a single connected cycle. Note also that $\Lambda = (\sum_{a=0}^{n-1} g^a) x^{n-1} y^{n-1}$ is a two-sided integral in $H_n(\omega)$, so $H_n(\omega)$ is unimodular.
+Furthermore, $A := x \otimes 1$ and $B_{\mathrm{op}} := g \otimes x$ satisfy $B_{\mathrm{op}} A = \omega A B_{\mathrm{op}}$; because $\omega$ is a primitive $n$-th root of unity, the $q$-binomial coefficients $\binom{n}{r}_\omega$ vanish for $1 \le r \le n - 1$, giving $\Delta(x)^n = A^n + B_{\mathrm{op}}^n = x^n \otimes 1 + g^n \otimes x^n = 0$. The same argument with $\omega^{-1}$ gives $\Delta(y)^n = 0$. Coassociativity and counit axioms hold immediately on the skew-primitive generators $x, y$ and group-like generator $g$, and extend to all of $H_n(\omega)$ since $\Delta$ and $\varepsilon$ are algebra homomorphisms. For the antipode $S$, $S$ reverses all defining relations: $S(g)^n = g^{-n} = 1$, $S(x)^n = (-g^{-1}x)^n = (-1)^n \omega^{-\binom{n}{2}} g^{-n} x^n = 0$, similarly $S(y)^n = 0$, $S(x) S(g) = (-g^{-1}x)g^{-1} = -\omega g^{-2} x = \omega S(g) S(x)$, $S(y) S(g) = \omega^{-1} S(g) S(y)$, and $S(y) S(x) = \omega^{-1} g^{-2} yx = \omega^{-1} S(x) S(y)$, so $S$ extends uniquely to an algebra anti-homomorphism of $H_n(\omega)$. On generators, $S(x) \cdot 1 + S(g) x = -g^{-1}x + g^{-1}x = 0 = x S(1) + g S(x)$ (and identically for $y, g$); because $\Delta$ is multiplicative and $S$ is anti-multiplicative, the set of elements satisfying $m(S \otimes \Id)\Delta(h) = \varepsilon(h)1 = m(\Id \otimes S)\Delta(h)$ is a subalgebra of $H_n(\omega)$, so the antipode axiom holds identically on $H_n(\omega)$.
+
+Because $\varepsilon \colon H_n(\omega) \to k$ is a surjective algebra homomorphism, $\m = \ker(\varepsilon)$ is a two-sided ideal with $H_n(\omega)/\m \cong k$. For indecomposability and non-locality, let $J := (x, y) \triangleleft H_n(\omega)$; then $J^{2n-1} = 0$ and $H_n(\omega)/J \cong k[C_n] \cong k^n$ (as $\Char(k) \nmid n$), so $J = \rad(H_n(\omega))$ and the Fourier idempotents $e_j = \frac{1}{n} \sum_{r=0}^{n-1} \omega^{-jr} g^r$ ($j \in \Z/n\Z$) are $n \ge 2$ primitive orthogonal idempotents. Since $x g^r = \omega^{-r} g^r x$, we have
+\[
+x e_j = \frac{1}{n} \sum_{r=0}^{n-1} \omega^{-jr} x g^r = \frac{1}{n} \sum_{r=0}^{n-1} \omega^{-(j+1)r} g^r x = e_{j+1} x \neq 0
+\]
+(and similarly $y e_j = e_{j-1} y \neq 0$), so every central idempotent must take a constant value in $\{0, 1\}$ along the connected $n$-cycle of vertices; thus $H_n(\omega)$ is indecomposable and non-local. To verify pointedness, grade $H_n(\omega)$ as a coalgebra by total $(x, y)$-degree $d = b + c$; its degree-$0$ subcoalgebra is $k[C_n]$, and in the dual algebra $H_n(\omega)^*$ the annihilator of $k[C_n]$ is a nilpotent ideal (convolution strictly increases the minimum positive degree of a nonzero pairing, while total degree is bounded by $2n - 2$) with quotient $k[C_n]^* \cong k^n$, so every simple $H_n(\omega)^*$-module (equivalently every simple subcoalgebra of $H_n(\omega)$) is $1$-dimensional. Note also that $\Lambda = (\sum_{a=0}^{n-1} g^a) x^{n-1} y^{n-1}$ satisfies $g\Lambda = \Lambda g = \Lambda$ and $x\Lambda = \Lambda x = y\Lambda = \Lambda y = 0$, so $\Lambda$ is a nonzero two-sided integral in $H_n(\omega)$ and $H_n(\omega)$ is unimodular. Moreover, for any PBW monomial $h = g^a x^b y^c$, expanding $\Delta(h) = (g \otimes g)^a (x \otimes 1 + g \otimes x)^b (y \otimes 1 + g \otimes y)^c$ shows that the first tensor factor reaches $x^{n-1} y^{n-1}$ only when $b = c = n - 1$ and every skew-primitive term contributes to the first tensor factor, giving $(g^a x^{n-1} y^{n-1}) \otimes g^a$; hence $(\lambda \otimes \Id)\Delta(h) = \delta_{a,0} \cdot 1 = \lambda(h) 1$, so $\lambda$ is a right integral in $H_n(\omega)^*$.
 
 Now compute $B(t_1, t_2) = \lambda(t_1 t_2)$ on basis monomials $t_1 = g^{a_1} x^{b_1} y^{c_1}$ and $t_2 = g^{a_2} x^{b_2} y^{c_2}$. By \eqref{eq:Hn-mult}, $B(t_1, t_2) \neq 0$ if and only if $a_1 + a_2 \equiv 0 \pmod n$, $b_1 + b_2 = n - 1$, and $c_1 + c_2 = n - 1$, so $B$ is a monomial matrix with nonzero entries in $\langle \omega \rangle$, hence nondegenerate. Comparing the exponents $e_{12}$ of $t_1 t_2$ and $e_{21}$ of $t_2 t_1$ modulo $n$ for this complementary pair yields
 \begin{align*}
@@ -594,15 +606,17 @@ Thus $\ord(\sigma) = n$ and $\Tr(\sigma) = n \bigl(\sum_{b=0}^{n-1} \omega^b\big
 \[
 \sigma'(g^a x^b y^c) = g^{-1} (\omega^{b-c} g^a x^b y^c) g = \omega^{b-c} \cdot \omega^{c-b} g^a x^b y^c = g^a x^b y^c,
 \]
-so $\sigma' = \Id$ ($\Tr(\sigma') = n^3 \neq 0$) and $B'$ is symmetric while $B$ is non-symmetric. By Lemma~\ref{lem:homothety-invariants}(i), $B$ and $B'$ are never homothetic over any extension $K/k$.
+so $\sigma' = \Id$ ($\Tr(\sigma') = n^3 \cdot 1_k \neq 0$ since $\Char(k) \nmid n$) and $B'$ is symmetric while $B$ is non-symmetric. By Lemma~\ref{lem:homothety-invariants}(i), $B$ and $B'$ are never homothetic over any extension $K/k$.
 
 \medskip
 \noindent\textbf{Proof of (iii).}
-In $A_6(\omega)$, every triple product of elements in $\{x, y, xy, yx\}$ vanishes, and $\m = \operatorname{span}_k\{e_2, x, y, xy, yx\}$ is a two-sided ideal with $A_6(\omega)/\m \cong k e_1 \cong k$. Indecomposability follows from $e_1 x e_2 = x \neq 0$. The form $B$ has $B(e_1, xy) = B(xy, e_1) = 1$, $B(e_2, yx) = B(yx, e_2) = \omega^{-1}$, $B(x, y) = 1$, and $B(y, x) = \omega^{-1}$, so $\det B = -\omega^{-3} \neq 0$ and $\sigma = \diag(1, 1, \omega, \omega^{-1}, 1, 1)$ has exact order $n$. For $u = e_1 + \omega e_2$, $\sigma(u) = u$, so $N_\sigma(u) = u^n = e_1 + \omega^n e_2 = 1 \in Z(A_6(\omega))$, whereas $\sigma'(x) = (e_1 + \omega e_2)(\omega x)(e_1 + \omega^{-1} e_2) = x$ and $\sigma'(y) = y$, giving $\sigma' = \Id$ ($B'$ symmetric) while $B$ is non-symmetric.
+In $A_6(\omega)$, every triple product of elements in $\{x, y, xy, yx\}$ vanishes, and $\m = \operatorname{span}_k\{e_2, x, y, xy, yx\}$ is a two-sided ideal with $A_6(\omega)/\m \cong k e_1 \cong k$. Indecomposability follows from $e_1 x e_2 = x \neq 0$, and non-locality from the orthogonal idempotents $e_1, e_2$. The form $B$ has $B(e_1, xy) = B(xy, e_1) = 1$, $B(e_2, yx) = B(yx, e_2) = \omega^{-1}$, $B(x, y) = 1$, and $B(y, x) = \omega^{-1}$, so $\det B = -\omega^{-3} \neq 0$ and $\sigma = \diag(1, 1, \omega, \omega^{-1}, 1, 1)$ has exact order $n$. For $u = e_1 + \omega e_2$, $\sigma(u) = u$, so $N_\sigma(u) = u^n = e_1 + \omega^n e_2 = 1 \in Z(A_6(\omega))$, whereas $\sigma'(x) = (e_1 + \omega e_2)(\omega x)(e_1 + \omega^{-1} e_2) = x$ and $\sigma'(y) = y$, giving $\sigma' = \Id$ ($B'$ symmetric) while $B$ is non-symmetric.
 
 \medskip
 \noindent\textbf{Proof of (iv).}
-Let $\Char(k) \neq 2$ and $n = 1$ (so $\sigma = \Id_R$ and $B$ is symmetric). First suppose $k$ is quadratically closed ($k^\times = (k^\times)^2$). If $N_\sigma(u) = u \in Z(R)$, then $B'$ is also symmetric, since $B'(r, s) = B(r, su) = B(su, r) = B(s, ur) = B(s, ru) = B'(s, r)$ for all $r, s \in R$ (cf.\ Lemma~7 of \cite{Murray2005}, which requires no locality assumption). Over any field of characteristic $\neq 2$, every nondegenerate symmetric bilinear form on a finite-dimensional vector space $R$ is orthogonal-basis diagonalizable; since $k^\times = (k^\times)^2$, each diagonal entry can be normalized to $1$ by scaling basis vectors. Thus $B$ and $B'$ are congruent to the identity matrix, hence isometric and a fortiori homothetic over $k$.
+First suppose $\Char(k) = 2$ and $n = 1$. Consider the $6$-dimensional indecomposable non-local algebra $A_6(1)$ of part (iii) with $\lambda(xy) = \lambda(yx) = 1$ (all other basis values $0$). Its Gram matrix is symmetric, nondegenerate ($\det B = 1$), and has zero diagonal, so $B$ is symmetric ($\sigma = \Id$) and alternating over every extension $K/k$. The element $xy \in A_6(1)$ is central (since $e_1(xy) = xy = (xy)e_1$, $e_2(xy) = 0 = (xy)e_2$, and $x, y$ annihilate $xy$ on both sides) with $(xy)^2 = 0$, so $u := 1 + xy \in Z(A_6(1))^\times$ satisfies $N_\sigma(u) = u \in Z(A_6(1))$ and $\sigma' = \Id$. However, $B'(1, 1) = \lambda(1 + xy) = 1 \neq 0$, so $B'$ is non-alternating, and by Lemma~\ref{lem:homothety-invariants}(ii) $B$ and $B'$ are not homothetic over any extension $K/k$.
+
+Now let $\Char(k) \neq 2$ and $n = 1$ (so $\sigma = \Id_R$ and $B$ is symmetric). First suppose $k$ is quadratically closed ($k^\times = (k^\times)^2$). If $N_\sigma(u) = u \in Z(R)$, then $B'$ is also symmetric, since $B'(r, s) = B(r, su) = B(su, r) = B(s, ur) = B(s, ru) = B'(s, r)$ for all $r, s \in R$ (cf.\ Lemma~7 of \cite{Murray2005}, which requires no locality assumption). Over any field of characteristic $\neq 2$, every nondegenerate symmetric bilinear form on a finite-dimensional vector space $R$ is orthogonal-basis diagonalizable; since $k^\times = (k^\times)^2$, each diagonal entry can be normalized to $1$ by scaling basis vectors. Thus $B$ and $B'$ are congruent to the identity matrix, hence isometric and a fortiori homothetic over $k$.
 
 Conversely, suppose $k$ is not quadratically closed, and choose $c \in k^\times \setminus (k^\times)^2$. Consider the $2$-dimensional commutative group algebra $R = k[C_2] \cong k \times k$ (valid since $\Char(k) \neq 2$), with augmentation ideal $\m = \{0\} \times k$ satisfying $R/\m \cong k$. Take the symmetric associative form $B((a_1, a_2), (b_1, b_2)) = a_1 b_1 + a_2 b_2$ (matrix $I_2$, $\det B = 1$) and the central unit $u = (1, c) \in Z(R)^\times$. Then $N_\sigma(u) = u \in Z(R)$, and $B'((a_1, a_2), (b_1, b_2)) = a_1 b_1 + c a_2 b_2$ has matrix $\diag(1, c)$ with $\det B' = c$. If there existed $\alpha \in k^\times$ and $V \in \GL_2(k)$ with $B' = \alpha V^T B V$, taking determinants would give $c = \det B' = \alpha^2 (\det V)^2 \det B = (\alpha \det V)^2 \in (k^\times)^2$, contradicting the choice of $c$.
 \end{proof}
@@ -610,7 +624,7 @@ Conversely, suppose $k$ is not quadratically closed, and choose $c \in k^\times 
 \section{Conclusion}
 \label{sec:conclusion}
 
-We have completely resolved Murray's Conjecture~16 from \cite{Murray2005} across all finite dimensions, all Nakayama orders $n \ge 1$, all fields $k$, and all characteristics. In the local setting $(R, \m)$ with $R/\m \cong k$ and $\ord(\sigma) = n$, the conjecture holds universally for $(k, n)$ if and only if $\Char(k) \nmid 2n$: when $\Char(k) \nmid 2n$, our constructive Maschke-Catalan factorization $V = S W^{-1}$ produces an explicit unipotent homothety over $k$ without requiring algebraic closure, whereas whenever $\Char(k) \mid 2n$ explicit local counterexamples fail over every field extension via an alternating-form obstruction (at $\Char(k) = 2$) or a Nakayama rank jump of $+4$ (at odd $\Char(k) = p \mid n$). In the literal non-local setting of \cite{Murray2005} (retaining only a codimension-one ideal $R/\m \cong k$), the conjecture fails for every $n \ge 2$ over every field $k$ (including finite-dimensional indecomposable unimodular Hopf algebras over $\C$), and for $n = 1$ ($\Char(k) \neq 2$) holds universally over $k$ if and only if $k$ is quadratically closed.
+We have determined completely and unconditionally the universal validity of Murray's Conjecture~16 from \cite{Murray2005} across all pairs $(k, n)$ of fields $k$ and Nakayama orders $n \ge 1$ (allowing arbitrary finite dimensions) and all characteristics. In the local setting $(R, \m)$ with $R/\m \cong k$ and $\ord(\sigma) = n$, the conjecture holds universally for $(k, n)$ if and only if $\Char(k) \nmid 2n$: when $\Char(k) \nmid 2n$, our constructive Maschke-Catalan factorization $V = S W^{-1}$ produces an explicit unipotent homothety over $k$ without requiring algebraic closure, whereas whenever $\Char(k) \mid 2n$ explicit local counterexamples fail over every field extension via an alternating-form obstruction (at $\Char(k) = 2$) or a Nakayama rank jump of $+4$ (at odd $\Char(k) = p \mid n$). In the literal non-local setting of \cite{Murray2005} (retaining only a codimension-one ideal $R/\m \cong k$), strictly non-local Conjecture~16 fails for every $n \ge 2$ over every field $k$ (including finite-dimensional indecomposable unimodular pointed Hopf algebras over $\C$), fails for $n = 1$ over every field of characteristic $2$ (via $A_6(1)$), and for $n = 1$ with $\Char(k) \neq 2$ holds universally over $k$ if and only if $k$ is quadratically closed.
 
 \appendix
 \section{Verification Architecture and Reproducibility Ledger}
@@ -629,11 +643,11 @@ All proofs of our main results in Sections~\ref{sec:prelim} through \ref{sec:non
 \toprule
 Layer / Script & Arithmetic / Engine & Exact Scope Verified \\
 \midrule
-\texttt{verify/verify\_zero\_float.py} & Exact $\Z, \Q, \F_p, \Q[\omega]/(\Phi_n)$, AST $(0,0,0)$ zero-float & Catalan series $k \le 20$; Ex.~17 all $4$ symbols $(\epsilon, c, d, f)$; $R_{\mathrm{cyc}}(n)$ ($n = 2..5$) over $\Q$; $\F_3[t]/(t^4) \otimes R_{\mathrm{Ex17}}$ ($L=7 > p=3$); Thm.~\ref{thm:char-sharp}a ($n = 1..6$); Thm.~\ref{thm:char-sharp}b dim $40$ ($p \in \{3,5,7,11,13\}$) and $(p,n) \in \{(3,3),(3,6),(5,5),(7,7)\}$; $Q_n$ ($n=2..6$), $A_6(\omega)$ ($n=2..6$), $H_n(\omega)$ ($n=2..4$), $\Q[C_2]$ \\
-\texttt{verify/hp\_check.py} & $50$-digit \texttt{mpmath} (\texttt{HP\_ALL\_PASS}) & Transcendental complex Ex.~17 ($\epsilon = \pi, c = e, d = \sqrt{2}, f = \gamma$) and $R_{\mathrm{cyc}}(n)$ ($n=2..5$) residual $< 10^{-45}$; complex traces of $H_n(e^{2\pi i/n})$ ($n=2..5$) and $A_6(e^{2\pi i/n})$ ($n=2..8$) \\
-\texttt{tests/test\_adversarial.py} & \texttt{pytest -W error} ($9$ tests) & AST $(0,0,0)$ audit; $\Z[1/2]$ denominators; negative controls (non-central norm, $\GL_2(\F_2)$ exhaustive search, non-local and char-$p$ obstructions) \\
+\texttt{verify/verify\_zero\_float.py} & Exact $\Z, \Q, \F_p, \Q[\omega]/(\Phi_n)$, AST $(0,0,0)$ zero-float & Catalan series $k \le 20$; Ex.~17 unrestricted $5$-symbol norm and $4$-symbol $(\epsilon, c, d, f)$ direct equality with \eqref{eq:ex17-V}; $R_{\mathrm{cyc}}(n)$ ($n = 2..5$) over $\Q$; $\F_3[t]/(t^4) \otimes R_{\mathrm{Ex17}}$ ($L=7 > p=3$); Thm.~\ref{thm:char-sharp}a ($n = 1..6$); Thm.~\ref{thm:char-sharp}b dim $40$ ($p \in \{3,5,7,11,13\}$) and $(p,n) \in \{(3,3),(3,6),(5,5),(7,7)\}$; $Q_n$ ($n=2..6$), full $6 \times 6$ Gram $A_6(\omega)$ ($n=2..6$), $A_6(1)$ char~$2$, $H_n(\omega)$ (full assoc.\ $n=2,3$; pairings/trace/twist $n=2..4$; $\sum \omega^j = 0$), $\Q[C_2]$ \\
+\texttt{verify/hp\_check.py} & $50$-digit \texttt{mpmath} (\texttt{HP\_ALL\_PASS}) & Selected non-rational complex Ex.~17 ($\epsilon = \pi, c = e, d = \sqrt{2}, f = \gamma$) and $R_{\mathrm{cyc}}(n)$ ($n=2..5$) residuals asserted $< 10^{-45}$ at $50$-digit precision (before JSON float serialization); complex traces of $H_n(e^{2\pi i/n})$ ($n=2..5$) and $A_6(e^{2\pi i/n})$ ($n=2..8$) \\
+\texttt{tests/test\_adversarial.py} & \texttt{pytest -W error} ($9$ tests) & AST $(0,0,0)$ audit; $\Z[1/2]$ denominators; full basis-level counit, coproduct, and antipode verification on $H_2(-1)$; fixed rational Ex.~17 samples; negative controls (non-central norm, $\GL_2(\F_2)$ exhaustive search, non-local and char-$p$ obstructions) \\
 \texttt{lean/MurrayFrobenius/} & Pure-\texttt{Init} Lean~4.36.0 & $46$ audited theorems (Table~\ref{tab:lean}), \texttt{-DwarningAsError=true}, $0$ \texttt{sorry}/\texttt{admit}/\texttt{native\_decide}, axioms $\subseteq \{\texttt{propext}, \texttt{Quot.sound}\}$ \\
-\texttt{verify/check\_tex\_parity.py} & Exact ledger parity & Verifies all table constants, Lean theorem count, zero prose dashes \\
+\texttt{verify/check\_tex\_parity.py} & Selected ledger parity & Verifies selected ledger constants, Lean/pytest counts, single-document integrity, author spelling, and prose punctuation \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -658,17 +672,44 @@ Module & Decls & Nature of Formalized Statements \\
 \end{table}
 
 \subsection*{Exact Reproduction Commands}
-From the repository root on Linux (or in GitHub Actions CI):
+From the repository root on Linux (using the pinned dependencies in \texttt{requirements.txt}, matching GitHub Actions CI):
 \begin{verbatim}
+pip install -r requirements.txt
 sha256sum --check SHA256SUMS
 python3 verify/verify_zero_float.py
 python3 verify/hp_check.py
 pytest -W error -v
 python3 verify/check_tex_parity.py
-cd lean && lake build && lake env lean AuditAxioms.lean
+cd lean && lake build
+lake env lean AuditAxioms.lean > /tmp/axioms.out
+python3 -c '
+import pathlib, re
+for p in pathlib.Path(".").rglob("*.lean"):
+    txt = p.read_text(encoding="utf-8")
+    assert not re.search(r"\b(sorry|admit|native_decide)\b", txt)
+raw = pathlib.Path("/tmp/axioms.out").read_text(encoding="utf-8")
+lines = [l.strip() for l in raw.splitlines() if l.strip()]
+assert len(lines) == 46
+for l in lines:
+    if "does not depend on any axioms" not in l:
+        m = re.search(r"\[(.*)\]", l).group(1)
+        ax = {x.strip() for x in m.split(",") if x.strip()}
+        assert ax <= {"propext", "Quot.sound"}, l
+print("LEAN_AXIOM_AUDIT_PASS")
+'
 \end{verbatim}
 
 \begin{thebibliography}{9}
+
+\bibitem{AndruskiewitschSchneider1998}
+N.~Andruskiewitsch and H.-J.~Schneider,
+\emph{Lifting of quantum linear spaces and pointed Hopf algebras of order $p^3$},
+J.\ Algebra \textbf{209} (1998), no.~2, 658-691.
+
+\bibitem{Helbig2012}
+M.~Helbig,
+\emph{On the lifting of Nichols algebras},
+Comm.\ Algebra \textbf{40} (2012), no.~9, 3317-3351.
 
 \bibitem{HornSergeichuk2006}
 R.~A.~Horn and V.~V.~Sergeichuk,

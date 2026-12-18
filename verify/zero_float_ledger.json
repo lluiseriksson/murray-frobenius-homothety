@@ -40,9 +40,11 @@
     "V_det": 1,
     "det_B": 1,
     "dim": 6,
+    "matches_printed_V": true,
     "nilpotency_L": 4,
     "order_sigma": 2,
-    "symbolic_4param_verified": true
+    "symbolic_4param_verified": true,
+    "unrestricted_5param_norm_verified": true
   },
   "theorem2_char_barriers": {
     "char2": [
@@ -156,33 +158,39 @@
     ]
   },
   "theorem3_nonlocal": {
+    "A6_char2_n1_verified": true,
     "A6_cyclotomic": [
       {
         "dim": 6,
+        "full_gram_verified": true,
         "n": 2,
         "tr_sig_expr": "2",
         "tr_sigp": 6
       },
       {
         "dim": 6,
+        "full_gram_verified": true,
         "n": 3,
         "tr_sig_expr": "3",
         "tr_sigp": 6
       },
       {
         "dim": 6,
+        "full_gram_verified": true,
         "n": 4,
         "tr_sig_expr": "4",
         "tr_sigp": 6
       },
       {
         "dim": 6,
+        "full_gram_verified": true,
         "n": 5,
         "tr_sig_expr": "-w**3 - w**2 + 3",
         "tr_sigp": 6
       },
       {
         "dim": 6,
+        "full_gram_verified": true,
         "n": 6,
         "tr_sig_expr": "5",
         "tr_sigp": 6
@@ -191,18 +199,21 @@
     "Hn_hopf": [
       {
         "dim": 8,
+        "full_assoc": true,
         "n": 2,
         "tr_sig": 0,
         "tr_sigp": 8
       },
       {
         "dim": 27,
+        "full_assoc": true,
         "n": 3,
         "tr_sig": 0,
         "tr_sigp": 27
       },
       {
         "dim": 64,
+        "full_assoc": false,
         "n": 4,
         "tr_sig": 0,
         "tr_sigp": 64

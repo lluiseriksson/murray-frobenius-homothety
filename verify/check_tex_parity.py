@@ -68,10 +68,12 @@ def main():
     assert n_tests == 9, f"Expected 9 pytest tests, got {n_tests}"
     assert f"(${n_tests}$ tests)" in tex
 
-    # 7. Verify exact numeric ledger constants referenced in main.tex
+    # 7. Verify selected exact numeric ledger constants referenced in main.tex
     assert zf["catalan_series"]["max_degree_checked"] == 20
     assert r"k \le 20" in tex
     assert zf["murray_ex17_symbolic"]["dim"] == 6
+    assert zf["murray_ex17_symbolic"]["unrestricted_5param_norm_verified"] is True
+    assert zf["murray_ex17_symbolic"]["matches_printed_V"] is True
     assert zf["local_higher_order"]["gf3_dim24_L7_gt_p3_verified"] is True
     assert r"24$-dimensional" in tex and r"L = 7 > p = 3" in tex
     assert len(zf["theorem2_char_barriers"]["char2"]) == 6
@@ -80,6 +82,8 @@ def main():
     assert all(r["diff"] == 4 for r in zf["theorem2_char_barriers"]["odd_general"])
     assert [r["n"] for r in zf["theorem3_nonlocal"]["Qn_universal"]] == [2, 3, 4, 5, 6]
     assert [r["n"] for r in zf["theorem3_nonlocal"]["A6_cyclotomic"]] == [2, 3, 4, 5, 6]
+    assert all(r["full_gram_verified"] is True for r in zf["theorem3_nonlocal"]["A6_cyclotomic"])
+    assert zf["theorem3_nonlocal"]["A6_char2_n1_verified"] is True
     assert [r["n"] for r in zf["theorem3_nonlocal"]["Hn_hopf"]] == [2, 3, 4]
     assert hp["dps"] == 50
     assert hp["ex17_max_err"] < 1e-45

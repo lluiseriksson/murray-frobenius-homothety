@@ -139,9 +139,28 @@ def check_murray_ex17_symbolic() -> dict:
     sigma = B.inv() * B.T
     assert sigma ** 2 == eye(6) and sigma != eye(6)
 
-    alpha, e, c, d, f = symbols("alpha e c d f")
+    alpha, a_sym, b_sym, e, c, d, f = symbols("alpha a b e c d f")
+    # First verify the UNRESTRICTED 5-parameter norm formula N_sigma(1 + ax + by + cxy + dyx + fxyx)
+    u_gen = [sp.S(1), a_sym, b_sym, c, d, f]
+    sig_u_gen = list(sigma * Matrix(u_gen))
+    Nu_gen = [sp.S(0)] * 6
+    for i in range(6):
+        for j in range(6):
+            k = mult.get((i, j))
+            if k is not None:
+                Nu_gen[k] = expand(Nu_gen[k] + u_gen[i] * sig_u_gen[j])
+    expected_Nu_gen = [
+        sp.S(1),
+        expand(a_sym + b_sym),
+        expand(a_sym + b_sym),
+        expand(c + d + a_sym**2),
+        expand(c + d + b_sym**2),
+        expand(2 * f + (a_sym + b_sym) * (c + d)),
+    ]
+    assert Nu_gen == expected_Nu_gen, f"Unrestricted norm mismatch: {Nu_gen} != {expected_Nu_gen}"
+
+    # Now specialize to the central-norm locus b = -a = -e
     u_tilde = [sp.S(1), e, -e, c, d, f]
-    # Check N_sigma(u_tilde) is central
     sig_u = list(sigma * Matrix(u_tilde))
     Nu = [sp.S(0)] * 6
     for i in range(6):
@@ -179,6 +198,16 @@ def check_murray_ex17_symbolic() -> dict:
     assert simplify(S ** 2 - T) == zeros(6, 6)
     assert simplify(B.inv() * S.T * B - S) == zeros(6, 6)
     V = simplify(S * W.inv())
+    # Explicitly assert symbolic equality against the printed closed-form matrix eq:ex17-V
+    V_printed = Matrix([
+        [1, 0, 0, 0, 0, 0],
+        [0, 1, 0, 0, 0, 0],
+        [0, 0, 1, 0, 0, 0],
+        [(c + d) / 4, -e / 2, -e / 2, 1, 0, 0],
+        [(c + d) / 4, e / 2, e / 2, 0, 1, 0],
+        [f / 2, (3 * d - c) / 4, (3 * c - d) / 4, e, -e, 1],
+    ])
+    assert simplify(V - V_printed) == zeros(6, 6), f"Computed V differs from printed matrix: {V - V_printed}"
     assert simplify(V.T * B * V - Bp_tilde) == zeros(6, 6)
     assert simplify((alpha * V.T * B * V) - (alpha * Bp_tilde)) == zeros(6, 6)
     assert simplify(V.det()) == 1
@@ -188,18 +217,20 @@ def check_murray_ex17_symbolic() -> dict:
         "order_sigma": 2,
         "nilpotency_L": 4,
         "V_det": 1,
+        "unrestricted_5param_norm_verified": True,
+        "matches_printed_V": True,
         "symbolic_4param_verified": True,
     }
 
 
 def check_local_higher_order_and_small_char() -> dict:
     """
-    Verify Theorem 1 constructive formula V = S * W^{-1} on:
+    Verify Theorem 3.3 constructive formula V = S * W^{-1} on:
     (a) local cyclic Frobenius algebras R_cyc(n) for n = 2, 3, 4, 5 over Q
         with nontrivial central-norm units;
-    (b) a nilpotency-index L = 5 > p = 3 local Frobenius algebra over GF(3)
-        with n = 2 (char 3 does not divide 2*2 = 4, yet L = 5 > 3 so naive r!
-        would fail while the Z[1/2] Catalan-binomial series succeeds!).
+    (b) a nilpotency-index L = 7 > p = 3 local Frobenius algebra over GF(3)
+        with n = 2 (char 3 does not divide 2*2 = 4, yet L = 7 > 3 and N^3 != 0
+        so naive r! would fail while the Z[1/2] Catalan-binomial series succeeds!).
     """
     cyc_checked = []
     for n in [2, 3, 4, 5]:
@@ -542,25 +573,95 @@ def check_theorem3_nonlocal() -> dict:
         qn_res.append({"n": n, "dim": dim, "tr_sig": tr_sig, "tr_sigp": dim})
 
     # (2) Constant-dim 6D indecomposable A_6(omega) over exact cyclotomic ring Q[w]/(Phi_n(w)) for n=2..6
+    # Full 6x6 algebra multiplication, Gram matrix B6, Nakayama sigma6, twist u = e_1 + w*e_2, and symmetric Bp6
+    m6 = {
+        (0, 0): 0, (0, 2): 2, (0, 4): 4,
+        (1, 1): 1, (1, 3): 3, (1, 5): 5,
+        (2, 1): 2, (2, 3): 4,
+        (3, 0): 3, (3, 2): 5,
+        (4, 0): 4,
+        (5, 1): 5,
+    }
+    # Check associativity of A_6 exhaustively
+    for a_ in range(6):
+        for b_ in range(6):
+            ab = m6.get((a_, b_))
+            for c_ in range(6):
+                lhs = m6.get((ab, c_)) if ab is not None else None
+                bc = m6.get((b_, c_))
+                rhs = m6.get((a_, bc)) if bc is not None else None
+                assert lhs == rhs
     a6_res = []
     w = symbols("w")
     for n in [2, 3, 4, 5, 6]:
         phi = sp.cyclotomic_poly(n, w)
-        # Represent w^k mod phi(w)
         def red(expr):
             return sp.rem(Poly(expand(expr), w, domain="QQ"), Poly(phi, w, domain="QQ")).as_expr()
-        # sigma = diag(1, 1, w, w^{n-1}, 1, 1)
-        sig_diag = [sp.S(1), sp.S(1), w, red(w ** (n - 1)), sp.S(1), sp.S(1)]
+        w_inv = red(w ** (n - 1))
+        lam6 = [sp.S(0), sp.S(0), sp.S(0), sp.S(0), sp.S(1), w_inv]
+        B6 = zeros(6, 6)
+        for i in range(6):
+            for j in range(6):
+                k_ = m6.get((i, j))
+                if k_ is not None:
+                    B6[i, j] = lam6[k_]
+        # Verify det(B6) = -w^{-3} != 0 mod Phi_n(w) and B6 != B6.T
+        assert red(B6.det() + w ** ((3 * (n - 1)) % n)) == 0
+        assert red(B6[2, 3] - B6[3, 2]) != 0
+        # Verify B6 * sig6 == B6.T for sig6 = diag(1, 1, w, w^{-1}, 1, 1)
+        sig_diag = [sp.S(1), sp.S(1), w, w_inv, sp.S(1), sp.S(1)]
+        sig6 = sp.diag(*sig_diag)
+        prod_B_sig = B6 * sig6
+        for i in range(6):
+            for j in range(6):
+                assert red(prod_B_sig[i, j] - B6.T[i, j]) == 0
         # Verify exact order n
         assert all(red(x ** n - 1) == 0 for x in sig_diag)
         for d in range(1, n):
             if n % d == 0:
                 assert red(w ** d - 1) != 0
+        # Twist by u = e_1 + w*e_2: verify Bp6 = B6 * Ru6 is symmetric (sigma' = Id) and u^n = 1
+        Ru6 = zeros(6, 6)
+        u6 = [sp.S(1), w, sp.S(0), sp.S(0), sp.S(0), sp.S(0)]
+        for j, cj in enumerate(u6):
+            if cj != 0:
+                for i in range(6):
+                    k_ = m6.get((i, j))
+                    if k_ is not None:
+                        Ru6[k_, i] = red(Ru6[k_, i] + cj)
+        Bp6 = B6 * Ru6
+        for i in range(6):
+            for j in range(6):
+                assert red(Bp6[i, j] - Bp6[j, i]) == 0
         tr_sig = red(sum(sig_diag))
-        assert red(tr_sig - 6) != 0  # since w != 1
-        a6_res.append({"n": n, "dim": 6, "tr_sig_expr": str(tr_sig), "tr_sigp": 6})
+        assert red(tr_sig - 6) != 0
+        a6_res.append({"n": n, "dim": 6, "full_gram_verified": True, "tr_sig_expr": str(tr_sig), "tr_sigp": 6})
 
-    # (3) Unimodular indecomposable Hopf algebras H_n(omega) for n = 2, 3, 4 over exact Q[w]/(Phi_n(w))
+    # (2b) Strictly non-local char 2, n = 1 counterexample on A_6(1) with lambda(xy)=lambda(yx)=1, u = 1 + xy
+    B6_c2 = zeros(6, 6)
+    for i in range(6):
+        for j in range(6):
+            if m6.get((i, j)) in (4, 5):
+                B6_c2[i, j] = 1
+    assert B6_c2 == B6_c2.T and B6_c2.det() % 2 == 1
+    assert all(B6_c2[i, i] % 2 == 0 for i in range(6))  # B is alternating in char 2
+    # Check xy (index 4) is central with (xy)^2 = 0
+    for i in range(6):
+        assert m6.get((i, 4)) == m6.get((4, i))
+    assert m6.get((4, 4)) is None
+    # Twist by u = e_1 + e_2 + xy (indices 0, 1, 4)
+    Ru6_c2 = zeros(6, 6)
+    for j in (0, 1, 4):
+        for i in range(6):
+            k_ = m6.get((i, j))
+            if k_ is not None:
+                Ru6_c2[k_, i] = (Ru6_c2[k_, i] + 1) % 2
+    Bp6_c2 = mat_mul_mod(B6_c2, Ru6_c2, 2)
+    # B'(1, 1) = (e_1 + e_2)^T Bp6_c2 (e_1 + e_2) = 1 mod 2 (non-alternating!)
+    one_vec = Matrix([1, 1, 0, 0, 0, 0])
+    assert int((one_vec.T * Bp6_c2 * one_vec)[0, 0]) % 2 == 1
+
+    # (3) Unimodular pointed Hopf algebras H_n(omega) for n = 2, 3, 4 over exact Q[w]/(Phi_n(w))
     hopf_res = []
     for n in [2, 3, 4]:
         phi = sp.cyclotomic_poly(n, w)
@@ -575,7 +676,7 @@ def check_theorem3_nonlocal() -> dict:
                 return None
             exp_w = (c1 * a2 - b1 * a2 + c1 * b2) % n
             return (((a1 + a2) % n, b1 + b2, c1 + c2), red(w ** exp_w))
-        # Verify associativity exhaustively for n = 2, 3 (and generator relations for n = 4)
+        # Verify full basis-triple associativity for n = 2, 3 (complementary pairings/trace/twist below for n = 2, 3, 4)
         if n <= 3:
             for t1 in basis:
                 for t2 in basis:
@@ -603,12 +704,9 @@ def check_theorem3_nonlocal() -> dict:
         for (a, b, c), val in zip(basis, sig_diag):
             sigp_val = red(val * (w ** ((c - b) % n)))
             assert sigp_val == 1
-        # Verify q-binomial vanishing for Delta(x)^n = 0 and Delta(y)^n = 0
-        qbin = sp.S(1)
-        for k in range(1, n):
-            # [n]_w = 1 + w + ... + w^{n-1} == 0 mod Phi_n(w)
-            assert red(sum(w ** j for j in range(n))) == 0
-        hopf_res.append({"n": n, "dim": dim, "tr_sig": 0, "tr_sigp": dim})
+        # Verify cyclotomic sum [n]_w = 1 + w + ... + w^{n-1} == 0 mod Phi_n(w)
+        assert red(sum(w ** j for j in range(n))) == 0
+        hopf_res.append({"n": n, "dim": dim, "full_assoc": (n <= 3), "tr_sig": 0, "tr_sigp": dim})
 
     # (4) Non-local n = 1 symmetric group algebra Q[C_2]: det B = 1, det B' = 2 (non-square in Q)
     B_c2 = Matrix([[1, 0], [0, 1]])
@@ -618,6 +716,7 @@ def check_theorem3_nonlocal() -> dict:
     return {
         "Qn_universal": qn_res,
         "A6_cyclotomic": a6_res,
+        "A6_char2_n1_verified": True,
         "Hn_hopf": hopf_res,
         "QC2_n1_det_ratio": 2,
     }

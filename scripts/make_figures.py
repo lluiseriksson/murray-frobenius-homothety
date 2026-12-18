@@ -64,9 +64,9 @@ def make_fig1_dichotomy():
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
     leg_patches = [
-        mpatches.Patch(color="#1b7837", label="T: True (Thm. 1, $V = SW^{-1}$)"),
-        mpatches.Patch(color="#b2182b", label="F2: False, char 2 alt. obst. (Thm. 2a)"),
-        mpatches.Patch(color="#d6604d", label="Fp: False, rank jump $+4$ (Thm. 2b)"),
+        mpatches.Patch(color="#1b7837", label="T: True (Thm. 3.3, $V = SW^{-1}$)"),
+        mpatches.Patch(color="#b2182b", label="F2: False, char 2 alt. obst. (Thm. 4.4a)"),
+        mpatches.Patch(color="#d6604d", label="Fp: False, rank jump $+4$ (Thm. 4.4b)"),
     ]
     ax.legend(handles=leg_patches, loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=1, frameon=False, fontsize=8.5)
 
@@ -80,15 +80,15 @@ def make_fig1_dichotomy():
     gap_a6 = [float((2 - 2 * mp.cos(2 * mp.pi / n)) / 6) for n in ns]
     gap_hn = [1.0 for _ in ns]
 
-    ax2.plot(ns, gap_hn, "o-", color="#2166ac", linewidth=2.0, markersize=6, label="$H_n(\\omega)$ Hopf ($\\dim = n^3$): gap $= 1$")
-    ax2.plot(ns, gap_qn, "s-", color="#762a83", linewidth=2.0, markersize=6, label="$Q_n(k)$ universal ($\\dim = 4n{+}2$): $\\frac{n}{2n+1}$")
-    ax2.plot(ns, gap_a6, "^-", color="#e08214", linewidth=2.0, markersize=6, label="$A_6(\\omega)$ ($\\dim = 6$): $\\frac{1 - \\cos(2\\pi/n)}{3}$")
+    ax2.plot(ns, gap_hn, "o-", color="#2166ac", linewidth=2.0, markersize=6, label="$H_n(\\omega)$ Hopf over $\\mathbb{C}$ ($\\dim = n^3$): gap $= 1$")
+    ax2.plot(ns, gap_qn, "s-", color="#762a83", linewidth=2.0, markersize=6, label="$Q_n(\\mathbb{C})$ ($\\dim = 4n{+}2$): $\\frac{n}{2n+1}$")
+    ax2.plot(ns, gap_a6, "^-", color="#e08214", linewidth=2.0, markersize=6, label="$A_6(\\omega)$ over $\\mathbb{C}$ ($\\dim = 6$): $\\frac{1 - \\cos(2\\pi/n)}{3}$")
     ax2.axhline(0, color="gray", linestyle="--", linewidth=0.9)
     ax2.set_xticks(ns)
     ax2.set_ylim(-0.05, 1.12)
     ax2.set_xlabel("Exact Nakayama order $n = \\mathrm{ord}(\\sigma)$", fontsize=10)
-    ax2.set_ylabel("Normalized trace gap $|\\mathrm{Tr}(\\sigma') - \\mathrm{Tr}(\\sigma)| / \\dim R$", fontsize=9.5)
-    ax2.set_title("(b) Non-local counterexamples (Thm. 3): $N_\\sigma(u) = 1$, $\\sigma' = \\mathrm{Id}$", fontsize=10, pad=10)
+    ax2.set_ylabel("Normalized trace gap over $\\mathbb{C}$: $|\\mathrm{Tr}(\\sigma') - \\mathrm{Tr}(\\sigma)| / \\dim R$", fontsize=9.2)
+    ax2.set_title("(b) Non-local counterexamples over $\\mathbb{C}$ (Thm. 5.1): $N_\\sigma(u) = 1$, $\\sigma' = \\mathrm{Id}$", fontsize=9.8, pad=10)
     ax2.grid(True, alpha=0.25)
     ax2.legend(loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=1, frameon=False, fontsize=8.5)
     ax2.spines["top"].set_visible(False)
@@ -111,11 +111,11 @@ def make_fig2_pipeline():
         (0.02, 0.30, 0.17, 0.45, "#e8f4f8", "#2166ac",
          "Input\n$u = \\alpha \\tilde{u}$\n$N_\\sigma(u) \\in Z(R)$\n$\\mathrm{char}(k) \\nmid 2n$"),
         (0.22, 0.30, 0.18, 0.45, "#eef7ee", "#1b7837",
-         "Step 1: Maschke\n$W = \\frac{1}{n}\\sum_{j=0}^{n-1}(\\sigma')^j\\sigma^{-j}$\n$\\sigma' W = W\\sigma$\n$W, W^t \\in \\mathcal{U}$"),
+         "Stage 1: Maschke\n$W = \\frac{1}{n}\\sum_{j=0}^{n-1}(\\sigma')^j\\sigma^{-j}$\n$\\sigma' W = W\\sigma$\n$W, W^t \\in \\mathcal{U}$"),
         (0.43, 0.30, 0.17, 0.45, "#fef6e7", "#d95f02",
-         "Step 2: Pullback\n$T = W^t \\rho_{\\tilde{u}} W$\n$T^t = T$ (self-adj.)\n$N = T - \\mathrm{Id},\\ N^L = 0$"),
+         "Stage 2: Pullback\n$T = W^t \\rho_{\\tilde{u}} W$\n$T^t = T$ (self-adj.)\n$N = T - \\mathrm{Id},\\ N^L = 0$"),
         (0.63, 0.30, 0.18, 0.45, "#f3eef8", "#7570b3",
-         "Step 3: Catalan $\\sqrt{T}$\n$S = \\sum_{r=0}^{L-1} c_r N^r$\n$c_r \\in \\mathbb{Z}[1/2]$\n$S^t = S,\\ S^2 = T$"),
+         "Stage 3: Catalan $\\sqrt{T}$\n$S = \\sum_{r=0}^{L-1} c_r N^r$\n$c_r \\in \\mathbb{Z}[1/2]$\n$S^t = S,\\ S^2 = T$"),
         (0.84, 0.30, 0.15, 0.45, "#e8f8ee", "#006837",
          "Output\n$V = S W^{-1} \\in \\mathcal{U}$\n$\\rho_u = \\alpha V^t V$\n$B'(r,s) = \\alpha B(Vr,Vs)$"),
     ]
@@ -131,10 +131,10 @@ def make_fig2_pipeline():
         ax.annotate("", xy=(x1, 0.525), xytext=(x0, 0.525),
                     arrowprops=dict(arrowstyle="-|>", color="#333333", lw=1.6))
 
-    ax.text(0.50, 0.90, "Constructive Unipotent Homothety Pipeline over Arbitrary Fields $k$ with $\\mathrm{char}(k) \\nmid 2n$ (Theorem 1)",
+    ax.text(0.50, 0.90, "Constructive Unipotent Homothety Pipeline over Arbitrary Fields $k$ with $\\mathrm{char}(k) \\nmid 2n$ (Theorem 3.3)",
             ha="center", va="center", fontsize=10.5, fontweight="bold")
-    ax.text(0.50, 0.10, "Requires $\\mathrm{char}(k) \\nmid n$ only in Step 1 (fails at odd $p \\mid n$, Thm. 2b) and $\\mathrm{char}(k) \\neq 2$ only in Step 3 (fails at char 2, Thm. 2a); locality ensures $W, W^t \\in \\mathcal{U}$ (fails globally, Thm. 3).",
-            ha="center", va="center", fontsize=8.3, color="#444444")
+    ax.text(0.50, 0.10, "Uses $\\mathrm{char}(k) \\nmid n$ in Stage 1 (fails at odd $p \\mid n$, Thm. 4.4b) and $\\mathrm{char}(k) \\neq 2$ in Stage 3 (fails at char 2, Thm. 4.4a); locality supplies $R = k \\cdot 1 \\oplus \\mathfrak{m}$ and nilpotent $\\mathfrak{m}$-filtration (Thm. 5.1).",
+            ha="center", va="center", fontsize=8.0, color="#444444")
 
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
