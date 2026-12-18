@@ -1,0 +1,245 @@
+{
+  "catalan_series": {
+    "c_0_to_5": [
+      "1",
+      "1/2",
+      "-1/8",
+      "1/16",
+      "-5/128",
+      "7/256"
+    ],
+    "max_degree_checked": 20
+  },
+  "local_higher_order": {
+    "cyclic_local_Q": [
+      {
+        "dim": 6,
+        "n": 2,
+        "verified": true
+      },
+      {
+        "dim": 8,
+        "n": 3,
+        "verified": true
+      },
+      {
+        "dim": 10,
+        "n": 4,
+        "verified": true
+      },
+      {
+        "dim": 12,
+        "n": 5,
+        "verified": true
+      }
+    ],
+    "gf3_N_cubed_nonzero": true,
+    "gf3_dim24_L7_gt_p3_verified": true
+  },
+  "murray_ex17_symbolic": {
+    "V_det": 1,
+    "det_B": 1,
+    "dim": 6,
+    "nilpotency_L": 4,
+    "order_sigma": 2,
+    "symbolic_4param_verified": true
+  },
+  "theorem2_char_barriers": {
+    "char2": [
+      {
+        "B_ker_alt": true,
+        "Bp_diag_1_1": 1,
+        "dim": 2,
+        "n": 1
+      },
+      {
+        "B_ker_alt": true,
+        "Bp_diag_1_1": 1,
+        "dim": 12,
+        "n": 2
+      },
+      {
+        "B_ker_alt": true,
+        "Bp_diag_1_1": 1,
+        "dim": 16,
+        "n": 3
+      },
+      {
+        "B_ker_alt": true,
+        "Bp_diag_1_1": 1,
+        "dim": 20,
+        "n": 4
+      },
+      {
+        "B_ker_alt": true,
+        "Bp_diag_1_1": 1,
+        "dim": 24,
+        "n": 5
+      },
+      {
+        "B_ker_alt": true,
+        "Bp_diag_1_1": 1,
+        "dim": 28,
+        "n": 6
+      }
+    ],
+    "odd_dim40": [
+      {
+        "dim": 40,
+        "n": 3,
+        "p": 3,
+        "rank_sig": 16,
+        "rank_sigp": 20
+      },
+      {
+        "dim": 40,
+        "n": 5,
+        "p": 5,
+        "rank_sig": 16,
+        "rank_sigp": 20
+      },
+      {
+        "dim": 40,
+        "n": 7,
+        "p": 7,
+        "rank_sig": 16,
+        "rank_sigp": 20
+      },
+      {
+        "dim": 40,
+        "n": 11,
+        "p": 11,
+        "rank_sig": 16,
+        "rank_sigp": 20
+      },
+      {
+        "dim": 40,
+        "n": 13,
+        "p": 13,
+        "rank_sig": 16,
+        "rank_sigp": 20
+      }
+    ],
+    "odd_general": [
+      {
+        "diff": 4,
+        "dim": 64,
+        "n": 3,
+        "p": 3,
+        "rank_sig": 32,
+        "rank_sigp": 36
+      },
+      {
+        "diff": 4,
+        "dim": 112,
+        "n": 6,
+        "p": 3,
+        "rank_sig": 80,
+        "rank_sigp": 84
+      },
+      {
+        "diff": 4,
+        "dim": 96,
+        "n": 5,
+        "p": 5,
+        "rank_sig": 64,
+        "rank_sigp": 68
+      },
+      {
+        "diff": 4,
+        "dim": 128,
+        "n": 7,
+        "p": 7,
+        "rank_sig": 96,
+        "rank_sigp": 100
+      }
+    ]
+  },
+  "theorem3_nonlocal": {
+    "A6_cyclotomic": [
+      {
+        "dim": 6,
+        "n": 2,
+        "tr_sig_expr": "2",
+        "tr_sigp": 6
+      },
+      {
+        "dim": 6,
+        "n": 3,
+        "tr_sig_expr": "3",
+        "tr_sigp": 6
+      },
+      {
+        "dim": 6,
+        "n": 4,
+        "tr_sig_expr": "4",
+        "tr_sigp": 6
+      },
+      {
+        "dim": 6,
+        "n": 5,
+        "tr_sig_expr": "-w**3 - w**2 + 3",
+        "tr_sigp": 6
+      },
+      {
+        "dim": 6,
+        "n": 6,
+        "tr_sig_expr": "5",
+        "tr_sigp": 6
+      }
+    ],
+    "Hn_hopf": [
+      {
+        "dim": 8,
+        "n": 2,
+        "tr_sig": 0,
+        "tr_sigp": 8
+      },
+      {
+        "dim": 27,
+        "n": 3,
+        "tr_sig": 0,
+        "tr_sigp": 27
+      },
+      {
+        "dim": 64,
+        "n": 4,
+        "tr_sig": 0,
+        "tr_sigp": 64
+      }
+    ],
+    "QC2_n1_det_ratio": 2,
+    "Qn_universal": [
+      {
+        "dim": 10,
+        "n": 2,
+        "tr_sig": 6,
+        "tr_sigp": 10
+      },
+      {
+        "dim": 14,
+        "n": 3,
+        "tr_sig": 8,
+        "tr_sigp": 14
+      },
+      {
+        "dim": 18,
+        "n": 4,
+        "tr_sig": 10,
+        "tr_sigp": 18
+      },
+      {
+        "dim": 22,
+        "n": 5,
+        "tr_sig": 12,
+        "tr_sigp": 22
+      },
+      {
+        "dim": 26,
+        "n": 6,
+        "tr_sig": 14,
+        "tr_sigp": 26
+      }
+    ]
+  }
+}

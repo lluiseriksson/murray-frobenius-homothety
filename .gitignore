@@ -1,0 +1,9 @@
+lean/.lake/
+**/__pycache__/
+.pytest_cache/
+*.pyc
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
